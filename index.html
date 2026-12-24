@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CafBeat · Coffee Log & Caffeine Tracker</title>
-<meta name="description" content="CafBeat · Coffee Log & Caffeine Tracker">
+<title>CafBeat Support</title>
+<meta name="description" content="Get help scanning cup labels, saving coffee reports, restoring CafBeat Pro and accessing your records.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/style.css">
 <script>
 (function () {
-  var L = {"zh-Hans": "咖律 · 咖啡记录与咖啡因追踪", "zh-Hant": "咖律 · 咖啡記錄與咖啡因追蹤", "en": "CafBeat · Coffee Log & Caffeine Tracker", "ja": "CafBeat · コーヒー記録とカフェイン管理", "ko": "CafBeat · 커피 기록과 카페인 관리", "th": "CafBeat · บันทึกกาแฟและติดตามคาเฟอีน"}, d = document.documentElement;
+  var L = {"zh-Hans":"咖律支持","zh-Hant":"咖律支援","en":"CafBeat Support","ja":"CafBeat サポート","ko":"CafBeat 고객 지원","th":"ฝ่ายสนับสนุน CafBeat"}, d = document.documentElement;
   function pick(c) {
     if (!c) return null;
     c = String(c).toLowerCase().replace(/_/g, "-");
@@ -21,7 +21,7 @@
   }
   var q = null;
   try { q = new URLSearchParams(location.search).get("lang"); } catch (e) {}
-  var lang = pick(q) || "en";
+  var lang = pick(q) || pick(navigator.language) || "en";
   d.setAttribute("data-lang", lang);
   d.lang = lang;
   document.title = L[lang];
@@ -44,16 +44,19 @@ html[data-lang="th"] section[data-lang="th"]{display:block}
 <main>
 <div class="hero">
   <img src="assets/icon.png" alt="">
-  <h1>咖律</h1>
-  <p>拍下杯贴，喝咖啡也有自己的节奏</p>
-  <p class="meta">CafBeat · iPhone</p>
+  <h1>咖律支持</h1>
+  <p>扫描杯贴，记录每一杯，听见一周的咖啡乐章。</p>
+  <p class="meta">2.0 · iPhone</p>
 </div>
 <ul class="features">
-  <li>拍一下杯贴或订单截图，自动识别品牌、饮品、规格和时间</li>
-  <li>本机离线识别，记录只存在你的手机和 iCloud</li>
-  <li>估算热量和咖啡因，画出体内咖啡因曲线</li>
-  <li>月报、年报和热敏小票风格的分享图</li>
+  <li>拍摄杯贴或导入订单截图，核对识别结果后保存。也可以手动记录。</li>
+  <li>查看咖啡因估算曲线，在周历、月历和桌面小组件回顾记录。</li>
+  <li>聆听周、月咖啡乐章，翻阅月册与年册。</li>
 </ul>
+<h2>常见问题</h2>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">怎样保存报告？</summary><p>打开周报或月报，选择主题和格式。经典主题图片可免费保存。其他主题图片、乐章视频和月册、年册的 PDF 或长图保存需要 Pro。</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">怎样恢复 Pro？</summary><p>使用原购买账户登录 App Store，在咖律的“设置”中点“恢复购买”。月订阅和年订阅可在 iPhone 的“设置”中点你的姓名，再进入“订阅”管理。</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">记录打不开怎么办？</summary><p>请先保留 App，解锁 iPhone 并检查剩余空间，然后重试。如仍无法打开，请邮件告知 iOS 版本、App 版本和出错步骤。请遮住截图中的个人信息。</p></details>
 <div class="links">
   <a href="https://wrzxnx.github.io/cafbeat-privacy/?lang=zh-Hans">隐私政策<span>我们如何处理你的信息</span></a>
   <a href="https://wrzxnx.github.io/cafbeat-terms/?lang=zh-Hans">用户协议<span>使用条款与 Pro 订阅说明</span></a>
@@ -69,17 +72,20 @@ html[data-lang="th"] section[data-lang="th"]{display:block}
 
 <main>
 <div class="hero">
-  <img src="../assets/icon.png" alt="">
-  <h1>咖律</h1>
-  <p>拍下杯貼，喝咖啡也有自己的節奏</p>
-  <p class="meta">CafBeat · iPhone</p>
+  <img src="assets/icon.png" alt="">
+  <h1>咖律支援</h1>
+  <p>掃描杯貼，記錄每一杯，聽見一週的咖啡樂章。</p>
+  <p class="meta">2.0 · iPhone</p>
 </div>
 <ul class="features">
-  <li>拍一下杯貼或訂單截圖，自動識別品牌、飲品、規格和時間</li>
-  <li>本機離線識別，記錄只存在你的手機和 iCloud</li>
-  <li>估算熱量和咖啡因，畫出體內咖啡因曲線</li>
-  <li>月報、年報和熱感小票風格的分享圖</li>
+  <li>拍攝杯貼或匯入訂單截圖，確認辨識結果後儲存。也可以手動記錄。</li>
+  <li>查看咖啡因估算曲線，透過週曆、月曆和主畫面小工具回顧紀錄。</li>
+  <li>聆聽每週和每月的咖啡樂章，翻閱月冊與年冊。</li>
 </ul>
+<h2>常見問題</h2>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">如何儲存報告？</summary><p>開啟週報或月報，選擇主題和格式。經典主題圖片可免費儲存。儲存其他主題圖片、樂章影片及月冊或年冊的 PDF 或長圖需要 Pro。</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">如何回復 Pro？</summary><p>使用購買時的帳號登入 App Store，在咖律的「設定」中點選「回復購買」。若要管理月訂閱或年訂閱，請開啟 iPhone「設定」，點選你的姓名，再選「訂閱項目」。</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">無法開啟紀錄怎麼辦？</summary><p>請勿刪除 App。解鎖 iPhone 並檢查剩餘空間後再試。若仍無法開啟，請來信提供 iOS 版本、App 版本及發生問題的步驟。請遮蔽截圖中的個人資訊。</p></details>
 <div class="links">
   <a href="https://wrzxnx.github.io/cafbeat-privacy/?lang=zh-Hant">隱私政策<span>我們如何處理你的資訊</span></a>
   <a href="https://wrzxnx.github.io/cafbeat-terms/?lang=zh-Hant">使用者協議<span>使用條款與 Pro 訂閱說明</span></a>
@@ -95,17 +101,20 @@ html[data-lang="th"] section[data-lang="th"]{display:block}
 
 <main>
 <div class="hero">
-  <img src="../assets/icon.png" alt="">
-  <h1>CafBeat</h1>
-  <p>Snap the cup label. Find your coffee rhythm.</p>
-  <p class="meta">咖律 · iPhone</p>
+  <img src="assets/icon.png" alt="">
+  <h1>CafBeat Support</h1>
+  <p>Scan a cup label. Log your coffee. Hear your week in music.</p>
+  <p class="meta">2.0 · iPhone</p>
 </div>
 <ul class="features">
-  <li>Snap a cup label or order screenshot to log brand, drink, size and time</li>
-  <li>Recognition runs offline on your iPhone; records stay on your device and iCloud</li>
-  <li>Calorie and caffeine estimates with a live caffeine curve</li>
-  <li>Monthly and yearly reports plus thermal-receipt share cards</li>
+  <li>Take a photo of a cup label or import an order screenshot. Check the details before saving, or log a cup by hand.</li>
+  <li>See your estimated caffeine curve and revisit your coffees in the weekly calendar, monthly calendar or Home Screen widgets.</li>
+  <li>Listen to weekly and monthly coffee melodies and browse your monthly and yearly books.</li>
 </ul>
+<h2>Common questions</h2>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">How do I save a report?</summary><p>Open a weekly or monthly report and choose a theme and format. Classic image reports are free to save. Pro adds other image themes, melody videos and PDF or long-image exports of monthly and yearly books.</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">How do I restore Pro?</summary><p>Sign in to the App Store with the account you used to buy Pro. In CafBeat, open Settings and tap Restore Purchases. To manage a monthly or yearly subscription, open iPhone Settings, tap your name, then Subscriptions.</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">What if my records won’t open?</summary><p>Keep the app installed. Unlock your iPhone, check available storage and try again. If the issue continues, email us your iOS version, app version and steps to reproduce it. Hide personal details in screenshots.</p></details>
 <div class="links">
   <a href="https://wrzxnx.github.io/cafbeat-privacy/?lang=en">Privacy Policy<span>How we handle your information</span></a>
   <a href="https://wrzxnx.github.io/cafbeat-terms/?lang=en">Terms of Use<span>Terms and CafBeat Pro subscription</span></a>
@@ -122,16 +131,19 @@ html[data-lang="th"] section[data-lang="th"]{display:block}
 <main>
 <div class="hero">
   <img src="assets/icon.png" alt="">
-  <h1>CafBeat</h1>
-  <p>カップラベルを撮るだけ。自分のコーヒーリズムを。</p>
-  <p class="meta">咖律 · iPhone</p>
+  <h1>CafBeat サポート</h1>
+  <p>ラベルを読み取り、毎日の一杯を記録。一週間をメロディーで振り返りましょう。</p>
+  <p class="meta">2.0 · iPhone</p>
 </div>
 <ul class="features">
-  <li>カップラベルや注文画面を撮るだけで、ブランド・ドリンク・サイズ・時刻を記録</li>
-  <li>認識は iPhone 上でオフライン。記録はデバイスと iCloud にだけ保存</li>
-  <li>カロリーとカフェインを推定し、体内カフェイン曲線を表示</li>
-  <li>月間・年間レポートとレシート風のシェア画像</li>
+  <li>カップのラベルを撮影するか、注文画面のスクリーンショットを読み込み、内容を確認して保存します。手入力もできます。</li>
+  <li>カフェインの推定グラフを確認し、週・月のカレンダーやホーム画面のウィジェットで記録を振り返れます。</li>
+  <li>週や月のコーヒーメロディーを聴いたり、月間・年間アルバムを閲覧したりできます。</li>
 </ul>
+<h2>よくある質問</h2>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">レポートを保存するには？</summary><p>週または月のレポートを開き、テーマと形式を選びます。クラシックの画像保存は無料です。他のテーマの画像、メロディー動画、月間・年間アルバムの PDF や縦長画像での保存には Pro が必要です。</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">Pro を復元するには？</summary><p>購入時のアカウントで App Store にサインインし、CafBeat の設定で「購入を復元」をタップします。月額・年額プランは iPhone の「設定」で自分の名前をタップし、「サブスクリプション」で管理できます。</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">記録が開けないときは？</summary><p>アプリを削除せず、iPhone のロックを解除して空き容量を確認し、もう一度お試しください。解決しない場合は iOS とアプリのバージョン、操作手順をメールでお知らせください。画像の個人情報は隠してください。</p></details>
 <div class="links">
   <a href="https://wrzxnx.github.io/cafbeat-privacy/?lang=ja">プライバシーポリシー<span>お客様の情報の取り扱いについて</span></a>
   <a href="https://wrzxnx.github.io/cafbeat-terms/?lang=ja">利用規約<span>規約と CafBeat Pro サブスクリプション</span></a>
@@ -148,16 +160,19 @@ html[data-lang="th"] section[data-lang="th"]{display:block}
 <main>
 <div class="hero">
   <img src="assets/icon.png" alt="">
-  <h1>CafBeat</h1>
-  <p>컵 라벨을 찍기만 하면, 나만의 커피 리듬.</p>
-  <p class="meta">咖律 · iPhone</p>
+  <h1>CafBeat 고객 지원</h1>
+  <p>컵 라벨을 스캔하고 커피를 기록해 한 주를 멜로디로 들어 보세요.</p>
+  <p class="meta">2.0 · iPhone</p>
 </div>
 <ul class="features">
-  <li>컵 라벨이나 주문 화면을 찍으면 브랜드, 음료, 사이즈, 시간을 기록</li>
-  <li>인식은 iPhone에서 오프라인으로, 기록은 기기와 iCloud에만 저장</li>
-  <li>칼로리와 카페인을 추정하고 체내 카페인 곡선 표시</li>
-  <li>월간·연간 리포트와 영수증 스타일 공유 이미지</li>
+  <li>컵 라벨을 촬영하거나 주문 화면을 불러와 인식 결과를 확인한 후 저장하세요. 직접 입력할 수도 있습니다.</li>
+  <li>카페인 추정 곡선을 확인하고 주간·월간 달력과 홈 화면 위젯에서 기록을 살펴보세요.</li>
+  <li>주간 및 월간 커피 멜로디를 듣고 월간·연간 앨범을 둘러보세요.</li>
 </ul>
+<h2>자주 묻는 질문</h2>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">리포트는 어떻게 저장하나요?</summary><p>주간 또는 월간 리포트에서 테마와 형식을 선택하세요. 클래식 테마 이미지는 무료로 저장할 수 있습니다. 다른 테마 이미지, 멜로디 동영상 및 월간·연간 앨범의 PDF나 긴 이미지 저장은 Pro에서 제공됩니다.</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">Pro를 어떻게 복원하나요?</summary><p>구매할 때 사용한 계정으로 App Store에 로그인하고 CafBeat 설정에서 ‘구매 복원’을 누르세요. 월간·연간 구독은 iPhone 설정에서 이름을 누른 뒤 ‘구독’에서 관리하세요.</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">기록이 열리지 않으면 어떻게 하나요?</summary><p>앱을 삭제하지 마세요. iPhone 잠금을 해제하고 저장 공간을 확인한 뒤 다시 시도하세요. 문제가 계속되면 iOS와 앱 버전, 문제 발생 과정을 이메일로 알려 주세요. 화면 캡처에서 개인 정보는 가려 주세요.</p></details>
 <div class="links">
   <a href="https://wrzxnx.github.io/cafbeat-privacy/?lang=ko">개인정보 처리방침<span>사용자의 정보를 처리하는 방법</span></a>
   <a href="https://wrzxnx.github.io/cafbeat-terms/?lang=ko">이용약관<span>약관 및 CafBeat Pro 구독 안내</span></a>
@@ -174,16 +189,19 @@ html[data-lang="th"] section[data-lang="th"]{display:block}
 <main>
 <div class="hero">
   <img src="assets/icon.png" alt="">
-  <h1>CafBeat</h1>
-  <p>แค่ถ่ายฉลากแก้ว ก็เจอจังหวะกาแฟของคุณ</p>
-  <p class="meta">咖律 · iPhone</p>
+  <h1>ฝ่ายสนับสนุน CafBeat</h1>
+  <p>สแกนฉลากแก้ว บันทึกกาแฟ แล้วฟังทำนองประจำสัปดาห์ของคุณ</p>
+  <p class="meta">2.0 · iPhone</p>
 </div>
 <ul class="features">
-  <li>ถ่ายฉลากแก้วหรือภาพหน้าจอคำสั่งซื้อ เพื่อบันทึกแบรนด์ เครื่องดื่ม ขนาด และเวลา</li>
-  <li>จดจำแบบออฟไลน์บน iPhone บันทึกอยู่บนอุปกรณ์และ iCloud ของคุณเท่านั้น</li>
-  <li>ประมาณแคลอรีและคาเฟอีน พร้อมกราฟคาเฟอีนในร่างกาย</li>
-  <li>รายงานรายเดือน รายปี และภาพแชร์สไตล์ใบเสร็จ</li>
+  <li>ถ่ายภาพฉลากแก้วหรือนำเข้าภาพหน้าจอคำสั่งซื้อ ตรวจสอบข้อมูลก่อนบันทึก หรือกรอกข้อมูลด้วยตัวเอง</li>
+  <li>ดูกราฟคาเฟอีนโดยประมาณและย้อนดูบันทึกในปฏิทินรายสัปดาห์ รายเดือน หรือวิดเจ็ตหน้าจอโฮม</li>
+  <li>ฟังทำนองกาแฟประจำสัปดาห์และเดือน แล้วเปิดดูอัลบั้มรายเดือนและรายปี</li>
 </ul>
+<h2>คำถามที่พบบ่อย</h2>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">จะบันทึกรายงานได้อย่างไร</summary><p>เปิดรายงานรายสัปดาห์หรือรายเดือน เลือกธีมและรูปแบบ บันทึกภาพธีมคลาสสิกได้ฟรี ส่วนธีมอื่น วิดีโอทำนองกาแฟ และการบันทึกอัลบั้มรายเดือนหรือรายปีเป็น PDF หรือภาพยาวต้องใช้ Pro</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">จะกู้คืน Pro ได้อย่างไร</summary><p>ลงชื่อเข้าใช้ App Store ด้วยบัญชีที่ใช้ซื้อ แล้วแตะ “กู้คืนการซื้อ” ในการตั้งค่าของ CafBeat หากต้องการจัดการสมาชิกรายเดือนหรือรายปี ให้เปิดการตั้งค่า iPhone แตะชื่อของคุณ แล้วเลือกการสมัครรับ</p></details>
+<details style="padding: 10px 0"><summary style="cursor: pointer; font-weight: 600">หากเปิดบันทึกไม่ได้ควรทำอย่างไร</summary><p>อย่าลบแอป ปลดล็อก iPhone ตรวจสอบพื้นที่ว่างแล้วลองอีกครั้ง หากยังมีปัญหา โปรดส่งอีเมลแจ้งเวอร์ชัน iOS เวอร์ชันแอป และขั้นตอนที่ทำให้เกิดปัญหา กรุณาปิดบังข้อมูลส่วนบุคคลในภาพหน้าจอ</p></details>
 <div class="links">
   <a href="https://wrzxnx.github.io/cafbeat-privacy/?lang=th">นโยบายความเป็นส่วนตัว<span>วิธีที่เราจัดการข้อมูลของคุณ</span></a>
   <a href="https://wrzxnx.github.io/cafbeat-terms/?lang=th">ข้อกำหนดการใช้งาน<span>ข้อกำหนดและการสมัครสมาชิก CafBeat Pro</span></a>
