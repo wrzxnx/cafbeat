@@ -1,42 +1,41 @@
 (() => {
   const $ = selector => document.querySelector(selector);
   const all = selector => [...document.querySelectorAll(selector)];
-  const url = new URL(location.href);
-  function language(tag) {
-    if (!tag) return;
-    const code = tag.toLowerCase().replaceAll('_', '-');
-    if (/^zh-(hant|tw|hk|mo)/.test(code)) return 'zh-Hant';
-    if (/^zh/.test(code)) return 'zh-Hans';
-    const base = code.split('-')[0];
-    if (['en','ja','ko','th'].includes(base)) return base;
-  }
-  const lang = language(url.searchParams.get('lang')) || language(navigator.language) || 'en';
-  const copy = translations[lang];
-  document.documentElement.lang = lang;
-  if (copy.title) {
-    document.title = copy.title;
-    $('meta[name=description]').content = copy.intro;
-  }
-  all('[data-i]').forEach(node => {
-    if (copy[node.dataset.i]) node.textContent = copy[node.dataset.i];
-  });
-  for (const key of ['terms','privacy']) {
-    const link = $('[data-i=' + key + ']');
-    link.search = '?lang=' + lang;
-  }
+  const lang = document.documentElement.lang;
+  const copy = JSON.parse($('#strings').textContent);
+  const links = all('.languages a');
   const picker = $('#language');
-  picker.value = lang;
-  picker.setAttribute('aria-label', copy.language);
-  $('#language-name').textContent = picker.selectedOptions[0].textContent;
+
+  function languageURL(link) {
+    const next = new URL(link.href);
+    if (next.protocol === 'file:') next.pathname += 'index.html';
+    next.search = location.search;
+    next.searchParams.delete('lang');
+    // Explicit English takes precedence over the browser language on the root page.
+    if (link.hreflang === 'en') next.searchParams.set('lang', 'en');
+    next.hash = location.hash;
+    return next;
+  }
   picker.onchange = () => {
-    const next = new URL(location.href);
-    next.searchParams.set('lang', picker.value);
-    location.assign(next);
+    location.assign(languageURL(links.find(link => link.hreflang === picker.value)));
   };
+  for (const link of links) {
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      location.assign(languageURL(link));
+    });
+  }
+
+  function openQuestion() {
+    const question = document.getElementById(location.hash.slice(1));
+    if (question?.matches('.faq details')) question.open = true;
+  }
+  openQuestion();
+  window.addEventListener('hashchange', openQuestion);
 
   const menu = $('#menu');
   const mobileNav = $('#mobile-nav');
-  menu.setAttribute('aria-label', copy.menu);
   function toggleMenu(open) {
     menu.setAttribute('aria-expanded', String(open));
     mobileNav.hidden = !open;
@@ -54,14 +53,12 @@
 
   function setImage(image, name) {
     image.dataset.art = name;
-    image.src = 'assets/' + lang + '/' + name + '.webp';
+    image.src = copy.root + 'assets/' + lang + '/' + name + '.webp';
     if (image.hasAttribute('data-panel')) {
       const article = image.closest('article');
       image.alt = article.querySelector('h3').textContent + ' · ' + article.querySelector('[aria-pressed=true]').textContent;
     }
   }
-  all('[data-art]').forEach(image => setImage(image, image.dataset.art));
-  $('[data-art=score]').alt = $('[data-i=listen]').textContent;
   all('[data-view]').forEach(button => {
     button.onclick = () => {
       for (const option of button.parentNode.children) option.setAttribute('aria-pressed', option === button);
@@ -93,7 +90,7 @@
   });
   $('#monthly').onclick = () => {
     audio.pause();
-    showImage('assets/' + lang + '/album0.webp', copy.monthly, true);
+    showImage(copy.root + 'assets/' + lang + '/album0.webp', copy.monthly, true);
     // If autoplay is unavailable the dialog still has the native audio controls.
     monthAudio.play().catch(() => {});
   };
@@ -140,7 +137,7 @@
       button.title = name + ' · ' + time;
       button.setAttribute('aria-label', copy.play + ' · ' + name + ' ' + time);
       button.style.top = height + 'px';
-      button.innerHTML = '<img alt="" src="assets/cups/' + color + '.png">';
+      button.innerHTML = '<img alt="" src="' + copy.root + 'assets/cups/' + color + '.png">';
       button.onclick = () => { seek(start); play(); };
       day.append(button);
       cups.push({button, day, start});
@@ -213,7 +210,7 @@
       const position = audio.ended ? 0 : (audio.readyState ? audio.currentTime : offset);
       audio.pause();
       for (const option of sounds) option.setAttribute('aria-pressed', option === button);
-      audio.src = 'assets/audio/' + button.dataset.sound + '.wav';
+      audio.src = copy.root + 'assets/audio/' + button.dataset.sound + '.wav';
       seek(position);
       if (resume) play();
     };

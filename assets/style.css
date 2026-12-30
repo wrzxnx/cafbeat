@@ -273,3 +273,13 @@ footer small { margin-right: auto; font-size: 13px }
   :root { scroll-behavior: auto }
   *,*::after,*::before { animation: none !important; transition: none !important }
 }
+
+.languages { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; order: 3 }
+.languages a { padding: 4px 0 }
+.languages [aria-current] { color: var(--ink); font-weight: 650 }
+article[id],.faq details { scroll-margin-top: 24px }
+@media (min-width: 761px) {
+  .support > div:first-child { position: sticky; top: 32px; align-self: start }
+}
+.faq .related { font-size: 14px; font-weight: 600; margin-top: 10px }
+.faq .related:hover { text-decoration: underline }

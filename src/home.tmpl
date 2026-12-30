@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fcf8ef">
+  {{head}}
+  {{redirect}}
+  <link rel="icon" href="{{root}}assets/favicon.png">
+  <link rel="apple-touch-icon" href="{{root}}assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="{{root}}assets/style.css">
+  <noscript>
+    <style>
+      [data-play],#menu,#monthly,.tabs,.ticket,.hint,.language{display:none}
+      noscript audio{display:block;max-width:100%;margin:16px auto}
+    </style>
+  </noscript>
+  <script id="strings" type="application/json">{{strings}}</script>
+  <script defer src="{{root}}assets/site.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+    <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.1.8c.1 1.4-.5 2.9-1.4 4-1 1.1-2.2 1.8-3.6 1.7-.2-1.4.5-2.9 1.4-3.9.9-1 2.4-1.7 3.6-1.8ZM20.9 8.6a5.2 5.2 0 0 0-2.5 4.4 5.1 5.1 0 0 0 3.1 4.6c-.5 1.5-1.2 2.8-2.1 4-1 1.4-1.8 2.1-3.2 2.1-1.3 0-1.9-.9-3.9-.9-1.8 0-2.5.9-3.8.9-1.2 0-2.2-.9-3.2-2.3-2.1-2.8-3.6-8-1.6-11.5 1-1.8 2.9-3 4.9-3 1.5 0 2.8 1 3.8 1s2.8-1.2 4.5-1.1c.7 0 2.8.2 4 1.8Z"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4.6a2 2 0 0 1 3-1.8l12.6 7.5a2 2 0 0 1 0 3.4L8 21.2a2 2 0 0 1-3-1.8Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="5" stroke-linecap="round" d="M7.5 5v14m9-14v14"/></symbol>
+    <symbol id="waves" viewBox="0 0 32 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M2 10v4m5-8v12m5-15v18m5-14v10m5-12v14m5-10v6"/></symbol>
+    <symbol id="note" viewBox="0 0 44 48"><path fill="currentColor" d="M13 10Q13 7 16 7L39 2Q42 1 42 4V31C42 39 25 43 25 35Q25 27 37 27V12L18 16V38C18 46 1 49 1 41Q1 34 13 34Z"/></symbol>
+    <symbol id="spark" viewBox="0 0 30 38"><path fill="currentColor" d="M15 0C16 13 19 17 30 19C19 21 16 23 15 38C14 24 11 21 0 19C11 17 14 12 15 0Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="{{root}}assets/icon.png" width="44" height="44" alt="">CafBeat</a>
+    <nav>
+      <a href="#listen" data-i="listen">{{listen}}</a>
+      <a href="#features" data-i="features">{{features}}</a>
+      <a href="#support" data-i="support">{{support}}</a>
+    </nav>
+    <div class="actions">
+      <label class="language">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg>
+        <span id="language-name">{{languageName}}</span>
+        <svg viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg>
+        <select id="language" aria-label="{{language}}">
+          {{options}}
+        </select>
+      </label>
+      <a class="download" href="{{storeURL}}"><svg aria-hidden="true"><use href="#apple"/></svg><span data-i="download">{{download}}</span></a>
+      <button id="menu" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="{{menu}}"><span></span><span></span></button>
+    </div>
+    <nav id="mobile-nav" hidden>
+      <a href="#listen" data-i="listen">{{listen}}</a>
+      <a href="#features" data-i="features">{{features}}</a>
+      <a href="#support" data-i="support">{{support}}</a>
+    </nav>
+  </header>
+  <main>
+    <div class="intro" id="about">
+      <section class="wrap hero">
+        <div class="copy">
+          <div class="eyebrow"><svg aria-hidden="true"><use href="#waves"/></svg><span data-i="version">{{version}}</span></div>
+          <h1><span data-i="line1">{{line1}}</span> <em><span data-i="line2">{{line2}}</span><svg aria-hidden="true" viewBox="0 0 400 24" preserveAspectRatio="none"><path d="M3 19 Q140 -11 392 10 Q410 15 380 15 Q194 4 22 23 Q0 26 3 19Z"/><path d="M157 19Q268 6 361 18Q373 21 363 22Q271 14 157 21Z"/></svg></em></h1>
+          <p data-i="intro">{{intro}}</p>
+          <div class="cta">
+            <a class="store" href="{{storeURL}}"><svg aria-hidden="true"><use href="#apple"/></svg><span><small data-i="store">{{store}}</small>App Store</span></a>
+            <button type="button" class="preview" data-play><span class="disc"><svg aria-hidden="true"><use href="#play"/></svg></span><span data-play-label>{{play}}</span></button>
+          </div>
+        </div>
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 840 510" class="staff" fill="none">
+            <path id="ribbon" d="M1 296C168 345 160 48 383 162S655 456 848 158"/>
+            <use href="#ribbon" y="16"/><use href="#ribbon" y="32"/><use href="#ribbon" y="48"/><use href="#ribbon" y="64"/>
+          </svg>
+          <svg class="doodles" viewBox="0 0 580 520">
+            <use href="#note" x="46" y="85" width="44" height="48" transform="rotate(-15 68 109)"/>
+            <use href="#spark" x="95" y="58" width="21" height="28"/>
+            <use href="#spark" x="465" y="32" width="23" height="32"/>
+            <use href="#spark" x="489" y="59" width="12" height="17"/>
+            <use href="#spark" x="14" y="392" width="19" height="24"/>
+            <use href="#note" x="492" y="377" width="53" height="55" transform="rotate(15 518 405)"/>
+            <path class="ink" d="M523 185q17 -23 39 -27m-26 42q17 -12 38 -9M84 417l-14 23m30-15-5 31"/>
+            <path d="M35 292v-49q3 -1 6 5c4 9 24 11 14 33-2-10-7-13-14-15v34c-3 17-33 16-26 1q5-10 20-9Z" transform="translate(-16 10) rotate(-10 35 275)"/>
+          </svg>
+          <img class="vinyl" src="{{root}}assets/vinyl.webp" alt="" width="1080" height="1080" fetchpriority="high">
+        </div>
+      </section>
+      <section id="listen" class="wrap ticket" aria-labelledby="song">
+        <div class="track">
+          <button type="button" class="disc" data-play aria-label="{{play}}"><svg aria-hidden="true"><use href="#play"/></svg></button>
+          <div><h2 id="song" data-i="song">{{song}}</h2>
+            <div class="clock"><span id="elapsed">0:00</span> / 0:18</div>
+          </div>
+        </div>
+        <div id="score"></div>
+        <div class="sounds">
+          <button type="button" data-sound="piano" aria-pressed="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16m5-16v16m5-16v16"/><path d="M7 5v8m5-8v8m5-8v8" stroke-width="3.3"/></svg>
+            <span data-i="piano">{{piano}}</span>
+          </button>
+          <button type="button" data-sound="musicBox" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 12 2 9h15l2-9H3ZM9 16h6m-2-8V3l4 1"/><ellipse cx="10" cy="8" rx="3" ry="2"/></svg>
+            <span data-i="box">{{box}}</span>
+          </button>
+          <button type="button" data-sound="guitar" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 9c-3-3-6-2-7 0-1 2-5 1-6 5s4 9 8 8 3-5 5-6 3-4 0-7ZM15 9l6-6m-2 0 2 2m-4 0 2 2M5.5 15.5l3 3"/><circle cx="11" cy="13" r="2"/></svg>
+            <span data-i="guitar">{{guitar}}</span>
+          </button>
+        </div>
+        <audio id="audio" src="{{root}}assets/audio/piano.wav" preload="none"></audio>
+        <div id="error" role="alert" hidden></div>
+      </section>
+      <p class="hint wrap" data-i="hint">{{hint}}</p>
+      <noscript><audio controls src="{{root}}assets/audio/piano.wav" preload="none"></audio></noscript>
+    </div>
+    <section class="wrap features" id="features">
+      <h2 data-i="overview">{{overview}}</h2>
+      <article id="melody" class="melody">
+        <div class="description">
+          <svg aria-hidden="true"><use href="#note"/></svg>
+          <h3 data-i="melody">{{melody}}</h3>
+          <p data-i="melodyCopy">{{melodyCopy}}</p>
+          <noscript><audio controls src="{{root}}assets/audio/month.wav" preload="none"></audio></noscript>
+          <button id="monthly" type="button" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#play"/></svg><span data-i="monthly">{{monthly}}</span><small>1:15</small></button>
+        </div>
+        <img src="{{root}}assets/{{lang}}/score.webp" data-art="score" loading="lazy" alt="{{scoreAlt}}" width="1460" height="1628">
+      </article>
+      <div class="gallery">
+        <article id="scan" class="scan">
+          <h3 data-i="scan">{{scan}}</h3>
+          <p data-i="scanCopy">{{scanCopy}}</p>
+          <div class="tabs">
+            <button type="button" aria-pressed="true" data-view="scanner" data-i="camera">{{camera}}</button>
+            <button type="button" aria-pressed="false" data-view="batch" data-i="batch">{{batch}}</button>
+          </div>
+          <button type="button" aria-haspopup="dialog" class="display">
+            <img src="{{root}}assets/{{lang}}/ticket0.webp" data-art="ticket0" alt="" loading="lazy">
+            <img src="{{root}}assets/{{lang}}/ticket1.webp" data-art="ticket1" alt="" loading="lazy">
+            <img src="{{root}}assets/{{lang}}/scanner.webp" data-art="scanner" data-panel alt="{{scannerAlt}}" loading="lazy">
+          </button>
+        </article>
+        <article id="caffeine" class="caffeine">
+          <h3 data-i="caffeine">{{caffeine}}</h3>
+          <p data-i="caffeineCopy">{{caffeineCopy}}</p>
+          <div class="tabs">
+            <button type="button" aria-pressed="true" data-view="bed22">22:00</button>
+            <button type="button" aria-pressed="false" data-view="bed23">23:30</button>
+          </div>
+          <button type="button" aria-haspopup="dialog" class="display">
+            <img src="{{root}}assets/{{lang}}/bed22.webp" data-panel data-art="bed22" alt="{{bed22Alt}}" loading="lazy">
+          </button>
+        </article>
+        <article id="widgets" class="widgets">
+          <h3 data-i="widgets">{{widgets}}</h3>
+          <p data-i="widgetsCopy">{{widgetsCopy}}</p>
+          <div class="tabs">
+            <button type="button" aria-pressed="false" data-view="day1" data-i="today">{{today}}</button>
+            <button type="button" aria-pressed="true" data-view="wk1" data-i="week">{{week}}</button>
+            <button type="button" aria-pressed="false" data-view="mo0" data-i="month">{{month}}</button>
+          </div>
+          <button type="button" aria-haspopup="dialog" class="display">
+            <img src="{{root}}assets/{{lang}}/cup.webp" data-art="cup" alt="" loading="lazy">
+            <img src="{{root}}assets/{{lang}}/wk1.webp" data-panel data-art="wk1" alt="{{wk1Alt}}" loading="lazy">
+          </button>
+        </article>
+        <article id="books" class="books">
+          <h3 data-i="books">{{books}}</h3>
+          <p data-i="booksCopy">{{booksCopy}}</p>
+          <div class="tabs">
+            <button type="button" aria-pressed="true" data-view="album0" data-i="album">{{album}}</button>
+            <button type="button" aria-pressed="false" data-view="annual0" data-i="annual">{{annual}}</button>
+            <button type="button" aria-pressed="false" data-view="annual1" data-i="stats">{{stats}}</button>
+          </div>
+          <button type="button" aria-haspopup="dialog" class="display">
+            <img src="{{root}}assets/{{lang}}/album0.webp" data-panel data-art="album0" alt="{{album0Alt}}" loading="lazy">
+          </button>
+        </article>
+      </div>
+    </section>
+    <section class="wrap support" id="support">
+      <div>
+        <h2 data-i="faq">{{faq}}</h2>
+        <a href="mailto:wrzxnx@gmail.com">wrzxnx@gmail.com <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="faq">
+        {{faqItems}}
+      </div>
+    </section>
+  </main>
+  <dialog id="viewer">
+    <div class="sheet">
+      <img alt="">
+      <div id="calendar" hidden aria-hidden="true"></div>
+    </div>
+    <audio id="month-audio" controls preload="none" src="{{root}}assets/audio/month.wav" hidden></audio>
+    <button id="close" type="button" aria-label="{{close}}">×</button>
+  </dialog>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img src="{{root}}assets/icon.png" width="35" height="35" alt="">CafBeat</a>
+    <small>© 2026 CafBeat · iPhone · iOS 18+</small>
+    <a data-i="privacy" href="https://wrzxnx.github.io/cafbeat-privacy/?lang={{lang}}">{{privacy}}</a>
+    <a data-i="terms" href="https://wrzxnx.github.io/cafbeat-terms/?lang={{lang}}">{{terms}}</a>
+    <a data-i="contact" href="mailto:wrzxnx@gmail.com">{{contact}}</a>
+    <div class="languages" role="navigation" aria-label="{{language}}">
+      {{localeLinks}}
+    </div>
+  </footer>
+</body>
+</html>
