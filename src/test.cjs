@@ -9,6 +9,8 @@ const resolveStore = require('./store.cjs');
 const {siteOrigin,basePath,store,languages,guideLanguages} = require('./config.json');
 const base=siteOrigin+basePath;
 const root=path.resolve(__dirname,'..');
+const ids=Object.values(store.products).map(p=>p.expectedID);
+assert.equal(new Set(ids).size,ids.length,'Custom product page IDs must be distinct');
 const tags=Object.keys(languages);
 const topics=['scan-coffee-label','import-coffee-photos','coffee-melody','caffeine-at-bedtime','coffee-widget'];
 const address=(l,t='home')=>base+languages[l].path+(t==='home'?'':t==='story'?'story/':'guides/'+t+'/');
@@ -90,11 +92,18 @@ for(const lang of tags) for(const topic of ['home',...(guideLanguages.includes(l
   const downloads=all(html,/<a class="(?:download|store)" href="([^"]+)"/g);
   assert.equal(downloads.length,home?3:2);
   const resolved=resolveStore(store,topic);
+  const product=store.products[store.targets[topic]];
   for(const link of downloads){
     assert.equal(link,resolved.href);
+    const url=new URL(link);
+    if(product?.verifiedURL){
+      assert.equal(resolved.target,store.targets[topic],canonical);
+      assert.equal(url.pathname,new URL(product.verifiedURL).pathname);
+      assert.deepEqual(url.searchParams.getAll('ppid'),[product.expectedID]);
+    } else assert(!url.searchParams.has('ppid'),canonical);
     if(store.campaignURL){
       assert(resolved.campaign, 'Campaign was rejected for '+canonical);
-      const params=new URL(link).searchParams;
+      const params=url.searchParams;
       assert.deepEqual(params.getAll('pt'),[store.providerToken]);
       assert.deepEqual(params.getAll('ct'),[store.campaignToken]);
       if(resolved.target==='default')assert.equal(link,store.campaignURL);

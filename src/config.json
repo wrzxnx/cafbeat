@@ -88,16 +88,16 @@
     "campaignToken": "cafbeat01",
     "products": {
       "Scan": {
-        "expectedID": "1ce1991c-add7-4e14-a0a9-1af3d75a0e46",
-        "verifiedURL": null
+        "expectedID": "e3f5da81-52d1-4963-a956-b275c1c0953b",
+        "verifiedURL": "https://apps.apple.com/us/app/cafbeat-scan-coffee-labels/id6826456574?ppid=e3f5da81-52d1-4963-a956-b275c1c0953b"
       },
       "Caffeine": {
-        "expectedID": "c65f6622-b390-497b-9218-5505ca5af5b2",
-        "verifiedURL": null
+        "expectedID": "548b128c-b75d-4466-861f-78bb4c2c5e9d",
+        "verifiedURL": "https://apps.apple.com/us/app/cafbeat-scan-coffee-labels/id6826456574?ppid=548b128c-b75d-4466-861f-78bb4c2c5e9d"
       },
       "Widgets": {
-        "expectedID": "4d254c26-df69-4a50-b38b-14126f841386",
-        "verifiedURL": null
+        "expectedID": "1639dc8c-977c-4ea9-bf3e-1e172e76761b",
+        "verifiedURL": "https://apps.apple.com/us/app/cafbeat-scan-coffee-labels/id6826456574?ppid=1639dc8c-977c-4ea9-bf3e-1e172e76761b"
       }
     },
     "targets": {
