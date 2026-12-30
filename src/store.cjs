@@ -46,15 +46,25 @@ function resolveStore(config, topic) {
   }
   if (config.campaignURL) {
     try {
-      const params = parse(config.campaignURL).searchParams;
-      if (params.has('ppid') || !/^[1-9]\d*$/.test(params.get('pt')) ||
-          params.get('ct') !== 'CafBeat_Website' || (params.has('mt') && !/^[1-9]\d*$/.test(params.get('mt')))) {
+      const promo = parse(config.campaignURL);
+      const params = promo.searchParams;
+      if ([...params.keys()].some(key=>!campaignKeys.includes(key)) ||
+          !/^[1-9]\d*$/.test(params.get('pt')) || params.get('pt') !== config.providerToken ||
+          !config.campaignToken || params.get('ct') !== config.campaignToken ||
+          (params.has('mt') && !/^[1-9]\d*$/.test(params.get('mt')))) {
         throw Error('官网活动参数缺失或不符');
       }
       if (params.has('mt') && url.searchParams.has('mt') && params.get('mt') !== url.searchParams.get('mt')) {
         throw Error('mt 与产品页冲突');
       }
-      for (const key of campaignKeys) if (params.has(key)) url.searchParams.set(key,params.get(key));
+      // Keep Apple's exact link for the default listing, including product fallbacks.
+      if (target === 'default') {
+        url = promo;
+      } else {
+        for (const key of campaignKeys) {
+          if (params.has(key)) url.searchParams.set(key,params.get(key));
+        }
+      }
       campaign = true;
     } catch (e) {
       warnings.push('Campaign · ' + e.message);

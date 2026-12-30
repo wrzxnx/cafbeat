@@ -83,7 +83,9 @@
   ],
   "store": {
     "defaultURL": "https://apps.apple.com/app/id6826456574",
-    "campaignURL": null,
+    "campaignURL": "https://apps.apple.com/app/apple-store/id6826456574?pt=118078598&ct=cafbeat01&mt=8",
+    "providerToken": "118078598",
+    "campaignToken": "cafbeat01",
     "products": {
       "Scan": {
         "expectedID": "1ce1991c-add7-4e14-a0a9-1af3d75a0e46",

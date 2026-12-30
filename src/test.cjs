@@ -89,7 +89,17 @@ for(const lang of tags) for(const topic of ['home',...(guideLanguages.includes(l
   for(const view of all(html,/data-view="([^"]+)"/g))exact('assets/'+lang+'/'+view+'.webp');
   const downloads=all(html,/<a class="(?:download|store)" href="([^"]+)"/g);
   assert.equal(downloads.length,home?3:2);
-  for(const link of downloads)assert.equal(link,resolveStore(store,topic).href);
+  const resolved=resolveStore(store,topic);
+  for(const link of downloads){
+    assert.equal(link,resolved.href);
+    if(store.campaignURL){
+      assert(resolved.campaign, 'Campaign was rejected for '+canonical);
+      const params=new URL(link).searchParams;
+      assert.deepEqual(params.getAll('pt'),[store.providerToken]);
+      assert.deepEqual(params.getAll('ct'),[store.campaignToken]);
+      if(resolved.target==='default')assert.equal(link,store.campaignURL);
+    }
+  }
   buttons+=downloads.length;
   const graph=JSON.parse(only(html,/<script type="application\/ld\+json">(.+?)<\/script>/g))['@graph'];
   const [page]=graph;assert.equal(page.url,canonical);assert.equal(page.name,title);assert.equal(page.description,desc);
@@ -165,9 +175,11 @@ const dest=topic=>resolveStore(test,topic);
 const plain=test.defaultURL;
 for(const t of Object.keys(test.targets))assert.equal(dest(t).href,plain);
 const {Scan,Caffeine,Widgets}=test.products;
-const promo=plain+'?pt=1&ct=CafBeat_Website&mt=8';
+test.providerToken='1';
+test.campaignToken='Test_Site';
+const promo=plain.replace('/app/','/app/apple-store/')+'?pt=1&ct=Test_Site&mt=8';
 test.campaignURL=promo;
-assert.equal(dest('home').href,promo);
+for(const t of Object.keys(test.targets)) assert.equal(dest(t).href,promo);
 test.campaignURL=null;
 const product=p=>plain+'?ppid='+p.expectedID+'&l=en';
 Scan.verifiedURL=product(Scan);
@@ -191,7 +203,8 @@ for(const bad of [product(Scan),plain,correct.replace('https:','http:'),correct.
   assert.equal(dest(topics[4]).target,'Widgets');
 }
 for(const bad of [promo+'&ct=wrong',promo+'&pt=2',promo+'&ppid='+Scan.expectedID,promo.replace('pt=1','pt='),
-  promo.replace('6826456574','10000'),promo.replace('Website','Other'),promo.replace('mt=8','mt=x'),promo+'?a=b']){
+  promo.replace('6826456574','10000'),promo.replace('Test_Site','Other'),promo.replace('mt=8','mt=x'),promo+'?a=b',
+  promo.replace('pt=1','pt=2'),promo+'&other=1',promo.replace('&ct=Test_Site','')]){
   test.campaignURL=bad;
   const out=dest(topics[0]);assert(!out.campaign && out.warnings.length);assert.equal(out.href,Scan.verifiedURL);
 }
