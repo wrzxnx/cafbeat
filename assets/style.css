@@ -24,6 +24,7 @@ section[id] { scroll-margin-top: 24px }
 header,.brand,nav,.actions,.download,.language,.cta,.store,.preview,.eyebrow,footer { display: flex; align-items: center }
 header { position: relative; z-index: 3; justify-content: space-between; height: 92px }
 .brand { gap: 11px; font-size: 27px; font-weight: 820; letter-spacing: -1.1px }
+.brand:lang(zh) { letter-spacing: .025em }
 .brand img { border-radius: 24%; box-shadow: 0 3px 7px #72330815 }
 nav,.actions { gap: clamp(20px,3vw,46px); font-size: 15px; font-weight: 550 }
 nav { margin-left: 6% }
@@ -62,7 +63,14 @@ h1 svg { width: 74%; height: .23em; position: absolute; right: 1%; bottom: -.16e
 .doodles { width: 100%; color: var(--orange); fill: currentColor }
 .ink { stroke: #443028; stroke-width: 5; stroke-linecap: round; fill: none }
 .vinyl { top: 1%; left: 8%; width: 86%; height: auto; filter: drop-shadow(3px 7px 4px #431e102b) drop-shadow(12px 24px 20px #74340f26) }
-.vinyl { animation: spin 18s linear infinite paused }
+/* Brief entrance motion even if the browser requires a tap for sound. */
+.vinyl { animation: spin 18s linear infinite paused, cue 4s ease-out }
+@keyframes cue { from { rotate: -18deg } to { rotate: 0deg } }
+.record-control { top: 1%; left: 8%; width: 86%; aspect-ratio: 1; border-radius: 50%; display: grid; align-items: end; justify-items: center; padding-bottom: 6% }
+.record-badge { display: inline-flex; max-width: 90%; min-height: 44px; min-width: 44px; justify-content: center; align-items: center; background: #fff9ef; color: var(--ink); box-shadow: 0 3px 16px #22130f45; border-radius: 40px; font-size: clamp(13px,1.3vw,16px); font-weight: 650; line-height: 1.25; padding: 10px }
+.record-badge svg { color: #d2410a; width: 20px; height: 20px; flex: none }
+#record-prompt { margin: 0 8px }
+.record-control:hover .record-badge,.record-control:focus-visible .record-badge { background: #ffdfb1 }
 .playing .vinyl { animation-play-state: running }
 @keyframes spin { to { transform: rotate(360deg) } }
 .ticket {

@@ -52,6 +52,16 @@ for(const lang of tags) for(const topic of ['home',...(guideLanguages.includes(l
   assert(!/noindex|localhost|127\.0\.0\.1|{{|(?:src|href)=""|autoplay|[?&]pt=0000/i.test(html));
   const ids=all(html,/ id="([^"]+)"/g);assert.equal(new Set(ids).size,ids.length,canonical);
   assert.equal(all(html,/<(h1)\b/g).length,1);
+  const brand=lang.startsWith('zh')?'咖律':'CafBeat';
+  assert.deepEqual(all(html,/<a class="brand"[^>]*><img[^>]*>([^<]+)<\/a>/g),[brand,brand]);
+  assert.equal(only(html,/property="og:site_name" content="([^"]+)"/g),brand);
+  if (lang.startsWith('zh')) assert(!html.split('<body')[1].includes('CafBeat'));
+  assert.equal(html.includes('class="record-control"'),home);
+  assert.equal(html.includes('id="record-prompt"'),home);
+  if (home) {
+    assert(html.includes('class="record-control" type="button" data-play'));
+    assert(html.includes('id="audio" src=') && !html.includes(' loop'));
+  }
   const title=only(html,/<title>([^<]+)<\/title>/g),desc=only(html,/name="description" content="([^"]+)"/g);
   titles.add(title);descriptions.add(desc);
   assert.equal(only(html,/rel="canonical" href="([^"]+)"/g),canonical);
@@ -87,6 +97,9 @@ for(const lang of tags) for(const topic of ['home',...(guideLanguages.includes(l
   if(home){
     const [,site,app,faq]=graph;
     assert.equal(site['@type'],'WebSite');assert.equal(app.downloadUrl,store.defaultURL);
+    assert.equal(site.name,brand);
+    assert.equal(app.name,brand);
+    assert.equal(app.alternateName,brand==='咖律'?'CafBeat':'咖律');
     assert.equal(app['@id'],base+'#app');assert.equal(app.operatingSystem,'iOS 18+');
     assert.equal(app.description,only(html,/<p data-i="intro">([^<]+)<\/p>/g));
     for (const link of [app.image,...app.screenshot])local(link,canonical);

@@ -62,7 +62,7 @@ const redirect = `<script>
 function metadata(lang, topic, c, guide) {
   const story=topic==='story';
   const canonical=url(lang,topic);
-  const title = guide ? guide.h1+' · '+(lang==='zh-Hans'?'咖律 CafBeat':'CafBeat') : c.title;
+  const title = guide ? guide.h1+' · '+c.brand : c.title;
   const description=guide ? guide.answer : c.description;
   const versions=guide ? guideLanguages : tags;
   const page={'@type':'WebPage','@id':canonical,url:canonical,name:title,description,inLanguage:lang,about:{'@id':appID}};
@@ -71,8 +71,8 @@ function metadata(lang, topic, c, guide) {
     page.mainEntity={'@id':appID};
     page.hasPart={'@id':canonical+'#support'};
     graph.push(
-      {'@type':'WebSite','@id':base+'#site',name:'CafBeat',url:base,inLanguage:tags},
-      {'@type':'MobileApplication','@id':appID,name:'CafBeat',alternateName:'咖律',softwareVersion:'2.0',
+      {'@type':'WebSite','@id':base+'#site',name:c.brand,url:base,inLanguage:tags},
+      {'@type':'MobileApplication','@id':appID,name:c.brand,alternateName:c.brand==='咖律'?'CafBeat':'咖律',softwareVersion:'2.0',
         applicationCategory:'LifestyleApplication',operatingSystem:'iOS 18+',availableOnDevice:'iPhone',
         inLanguage:tags,url:base,downloadUrl:store.defaultURL,sameAs:store.defaultURL,
         image:base+'assets/icon.png',description:c.intro,
@@ -85,7 +85,7 @@ function metadata(lang, topic, c, guide) {
   } else {
     page.breadcrumb={'@id':canonical+'#breadcrumb'};
     graph.push({'@type':'BreadcrumbList','@id':page.breadcrumb['@id'],itemListElement:[
-      {'@type':'ListItem',position:1,name:'CafBeat',item:url(lang)},
+      {'@type':'ListItem',position:1,name:c.brand,item:url(lang)},
       {'@type':'ListItem',position:2,name:story?guide.name:c.guides[topic],item:canonical}
     ]});
   }
@@ -98,7 +98,7 @@ function metadata(lang, topic, c, guide) {
     '<link rel="alternate" hreflang="x-default" href="'+url('en',topic)+'">',
     '<link rel="sitemap" type="application/xml" href="'+base+'sitemap.xml">',
     '<meta property="og:type" content="website">',
-    '<meta property="og:site_name" content="CafBeat">',
+    '<meta property="og:site_name" content="'+esc(c.brand)+'">',
     '<meta property="og:title" content="'+esc(title)+'">',
     '<meta property="og:description" content="'+esc(description)+'">',
     '<meta property="og:url" content="'+canonical+'">',

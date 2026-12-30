@@ -117,10 +117,12 @@ const translations = {
     },
     "lastTitle": "Every cup is worth remembering.",
     "lastCopy": "Start your coffee journal today and hear it come to life.",
-    "lastDownload": "Download CafBeat for free"
+    "lastDownload": "Download CafBeat for free",
+    "recordPrompt": "Tap to hear your week",
+    "brand": "CafBeat"
   },
   "zh-Hans": {
-    "title": "咖律 CafBeat｜iPhone 咖啡记录、杯贴识别与咖啡乐章",
+    "title": "咖律｜iPhone 咖啡记录、杯贴识别与咖啡乐章",
     "menu": "菜单",
     "language": "语言",
     "close": "关闭",
@@ -128,7 +130,7 @@ const translations = {
     "features": "功能一览",
     "support": "常见问题",
     "download": "免费下载",
-    "version": "咖律 CafBeat 2.0",
+    "version": "咖律 2.0",
     "line1": "把一周的咖啡，",
     "line2": "谱成一首曲子。",
     "intro": "拍下杯贴，核对后就能记一杯。相册里的旧照片也能批量补记。周末点一下播放，听听这一周的咖啡。",
@@ -224,7 +226,7 @@ const translations = {
         "文字识别在 iPhone 上完成。保存前可以手动补全或修改识别结果。"
       ]
     },
-    "description": "用咖律 CafBeat 2.0 扫描杯贴或一次导入最多 20 张照片，估算睡前咖啡因。免费试听周乐章和月乐章，翻看咖啡月册、年册和消费统计。支持 iOS 18 及以上版本。",
+    "description": "用咖律 2.0 扫描杯贴或一次导入最多 20 张照片，估算睡前咖啡因。免费试听周乐章和月乐章，翻看咖啡月册、年册和消费统计。支持 iOS 18 及以上版本。",
     "guides": {
       "scan-coffee-label": "拍杯贴记一杯",
       "import-coffee-photos": "从相册批量补记",
@@ -236,10 +238,12 @@ const translations = {
     },
     "lastTitle": "每一杯咖啡，都值得被记住。",
     "lastCopy": "从今天开始，听见属于你的咖啡日记。",
-    "lastDownload": "免费下载 CafBeat"
+    "lastDownload": "免费下载咖律",
+    "recordPrompt": "点一下，听见咖啡",
+    "brand": "咖律"
   },
   "zh-Hant": {
-    "title": "咖律 CafBeat 2.0｜iPhone 咖啡紀錄、咖啡因估算與咖啡樂章",
+    "title": "咖律 2.0｜iPhone 咖啡紀錄、咖啡因估算與咖啡樂章",
     "menu": "選單",
     "language": "語言",
     "close": "關閉",
@@ -247,7 +251,7 @@ const translations = {
     "features": "功能介紹",
     "support": "常見問題",
     "download": "免費下載",
-    "version": "咖律 CafBeat 2.0",
+    "version": "咖律 2.0",
     "line1": "把一週的咖啡，",
     "line2": "譜成一首曲子。",
     "intro": "拍下杯貼，確認後就能記一杯。相簿裡的舊照片也能一次補登。週末按下播放，聽聽這週的咖啡。",
@@ -343,7 +347,7 @@ const translations = {
         "文字辨識在 iPhone 上完成。儲存前可以手動補齊或修正內容。"
       ]
     },
-    "description": "用咖律 CafBeat 2.0 掃描杯貼或一次匯入最多 20 張照片，估算睡前咖啡因。免費試聽每週和每月的樂章，翻閱月冊、年冊和消費統計。支援 iOS 18 以上版本。",
+    "description": "用咖律 2.0 掃描杯貼或一次匯入最多 20 張照片，估算睡前咖啡因。免費試聽每週和每月的樂章，翻閱月冊、年冊和消費統計。支援 iOS 18 以上版本。",
     "guides": {
       "scan-coffee-label": "拍杯貼記一杯",
       "import-coffee-photos": "從相簿批次補登",
@@ -355,7 +359,9 @@ const translations = {
     "fallback": "英文教學",
     "lastTitle": "每一杯咖啡，都值得被記住。",
     "lastCopy": "從今天開始，聽見屬於你的咖啡日記。",
-    "lastDownload": "免費下載 CafBeat"
+    "lastDownload": "免費下載咖律",
+    "recordPrompt": "點一下，聽見咖啡",
+    "brand": "咖律"
   },
   "ja": {
     "title": "CafBeat 2.0｜iPhoneのコーヒー記録・カフェイン管理アプリ",
@@ -474,7 +480,9 @@ const translations = {
     "fallback": "英語ガイド",
     "lastTitle": "一杯ごとの思い出を、いつまでも。",
     "lastCopy": "今日から、あなただけのコーヒー日記を音にしてみませんか。",
-    "lastDownload": "CafBeat を無料でダウンロード"
+    "lastDownload": "CafBeat を無料でダウンロード",
+    "recordPrompt": "タップして聴く",
+    "brand": "CafBeat"
   },
   "ko": {
     "title": "CafBeat｜아이폰 커피 기록, 컵 라벨 스캔과 커피 멜로디",
@@ -593,7 +601,9 @@ const translations = {
     },
     "lastTitle": "커피 한 잔마다 기억하고 싶은 순간이 있어요.",
     "lastCopy": "오늘부터 나만의 커피 일기를 멜로디로 들어 보세요.",
-    "lastDownload": "CafBeat 무료 다운로드"
+    "lastDownload": "CafBeat 무료 다운로드",
+    "recordPrompt": "눌러서 들어 보세요",
+    "brand": "CafBeat"
   },
   "th": {
     "title": "CafBeat 2.0 | แอปบันทึกกาแฟและติดตามคาเฟอีนบน iPhone",
@@ -712,7 +722,9 @@ const translations = {
     "fallback": "คู่มือภาษาอังกฤษ",
     "lastTitle": "กาแฟทุกแก้วมีเรื่องราวให้จดจำ",
     "lastCopy": "เริ่มบันทึกกาแฟวันนี้ แล้วฟังเรื่องราวของคุณผ่านเสียงเพลง",
-    "lastDownload": "ดาวน์โหลด CafBeat ฟรี"
+    "lastDownload": "ดาวน์โหลด CafBeat ฟรี",
+    "recordPrompt": "แตะเพื่อฟังเพลง",
+    "brand": "CafBeat"
   }
 };
 if (typeof module !== "undefined") module.exports = translations;

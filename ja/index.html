@@ -90,12 +90,12 @@
             <button type="button" class="preview" data-play><span class="disc"><svg aria-hidden="true"><use href="#play"/></svg></span><span data-play-label>試聴する</span></button>
           </div>
         </div>
-        <div class="art" aria-hidden="true">
-          <svg viewBox="0 0 840 510" class="staff" fill="none">
+        <div class="art">
+          <svg viewBox="0 0 840 510" class="staff" aria-hidden="true" fill="none">
             <path id="ribbon" d="M1 296C168 345 160 48 383 162S655 456 848 158"/>
             <use href="#ribbon" y="16"/><use href="#ribbon" y="32"/><use href="#ribbon" y="48"/><use href="#ribbon" y="64"/>
           </svg>
-          <svg class="doodles" viewBox="0 0 580 520">
+          <svg class="doodles" aria-hidden="true" viewBox="0 0 580 520">
             <use href="#note" x="46" y="85" width="44" height="48" transform="rotate(-15 68 109)"/>
             <use href="#spark" x="95" y="58" width="21" height="28"/>
             <use href="#spark" x="465" y="32" width="23" height="32"/>
@@ -106,6 +106,9 @@
             <path d="M35 292v-49q3 -1 6 5c4 9 24 11 14 33-2-10-7-13-14-15v34c-3 17-33 16-26 1q5-10 20-9Z" transform="translate(-16 10) rotate(-10 35 275)"/>
           </svg>
           <img class="vinyl" src="../assets/vinyl.webp" alt="" width="1080" height="1080" fetchpriority="high">
+          <button class="record-control" type="button" data-play aria-label="試聴する" hidden>
+            <span class="record-badge"><svg aria-hidden="true"><use href="#play"/></svg><span id="record-prompt" hidden>タップして聴く</span></span>
+          </button>
         </div>
       </section>
             <section id="listen" class="wrap ticket" aria-labelledby="song">

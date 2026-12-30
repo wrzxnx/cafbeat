@@ -154,6 +154,9 @@
     if (!audio || !$('#score') || !copy.days) return;
     const sounds = all('[data-sound]');
     const plays = all('[data-play]');
+    const record = $('.record-control');
+    const prompt = $('#record-prompt');
+    if (record) record.hidden = false;
     let offset = 0;
     let frame;
     let lastCup;
@@ -208,22 +211,30 @@
       if (!audio.paused) frame = requestAnimationFrame(tick);
     }
     function state() {
-      const playing = !audio.paused;
+      const playing = !audio.paused && !audio.ended;
+      if (playing && prompt) prompt.hidden = true;
       const label = playing ? copy.pause : copy.play;
       document.body.classList.toggle('playing', playing);
       all('[data-play-label]').forEach(el => el.textContent = label);
       for (const button of plays) {
-        button.setAttribute('aria-label', label);
+        const showPrompt = button === record && prompt && !prompt.hidden;
+        button.setAttribute('aria-label', showPrompt ? prompt.textContent : label);
         button.querySelector('use').setAttribute('href', playing ? '#pause' : '#play');
       }
       cancelAnimationFrame(frame);
       tick();
     }
     const error = $('#error');
-    function play() {
+    function play(onEntry = false) {
       error.hidden = true;
       audio.play().catch(e => {
         if (e.name === 'AbortError') return;
+        if (onEntry && prompt) {
+          // A browser can decline sound until the listener presses Play.
+          prompt.hidden = false;
+          state();
+          return;
+        }
         error.textContent = copy.error;
         error.hidden = false;
         state();
@@ -256,6 +267,17 @@
     });
     audio.addEventListener('seeked', update);
     state();
+
+    // The record appears only on homepages. Never restart on pause or tab return.
+    if (record) {
+      function startPreview() {
+        if (document.hidden) return;
+        document.removeEventListener('visibilitychange', startPreview);
+        if (audio.paused && !audio.ended && !audio.currentTime && !offset && !$('#viewer')?.open) play(true);
+      }
+      if (document.hidden) document.addEventListener('visibilitychange', startPreview);
+      else startPreview();
+    }
   }
 
   initLanguages();
