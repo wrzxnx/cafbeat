@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wrzxnx.github.io/cafbeat/zh-Hans/</loc></url>
-  <url><loc>https://wrzxnx.github.io/cafbeat/zh-Hant/</loc></url>
   <url><loc>https://wrzxnx.github.io/cafbeat/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/guides/scan-coffee-label/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/guides/import-coffee-photos/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/guides/coffee-melody/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/guides/caffeine-at-bedtime/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/guides/coffee-widget/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/story/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/zh-Hans/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/zh-Hans/guides/scan-coffee-label/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/zh-Hans/guides/import-coffee-photos/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/zh-Hans/guides/coffee-melody/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/zh-Hans/guides/caffeine-at-bedtime/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/zh-Hans/guides/coffee-widget/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/zh-Hans/story/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/zh-Hant/</loc></url>
   <url><loc>https://wrzxnx.github.io/cafbeat/ja/</loc></url>
   <url><loc>https://wrzxnx.github.io/cafbeat/ko/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/ko/guides/scan-coffee-label/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/ko/guides/import-coffee-photos/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/ko/guides/coffee-melody/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/ko/guides/caffeine-at-bedtime/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/ko/guides/coffee-widget/</loc></url>
+  <url><loc>https://wrzxnx.github.io/cafbeat/ko/story/</loc></url>
   <url><loc>https://wrzxnx.github.io/cafbeat/th/</loc></url>
 </urlset>

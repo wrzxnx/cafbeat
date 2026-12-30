@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fcf8ef">
+  <title>사진첩에 모아 둔 컵 라벨로 월간 커피 기록 만들기 · CafBeat</title>
+  <meta name="description" content="CafBeat에서 컵 라벨 사진이나 주문 화면 캡처를 한 잔당 한 장씩 한 번에 2~20장까지 불러올 수 있어요. 한 잔씩 날짜와 음료를 확인하고 원하는 항목만 저장하세요. 해당 월의 앨범을 열면 마신 잔 수, 자주 마신 음료와 지출을 볼 수 있어요.">
+  <link rel="canonical" href="https://wrzxnx.github.io/cafbeat/ko/guides/import-coffee-photos/">
+  <link rel="alternate" hreflang="en" href="https://wrzxnx.github.io/cafbeat/guides/import-coffee-photos/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://wrzxnx.github.io/cafbeat/zh-Hans/guides/import-coffee-photos/">
+  <link rel="alternate" hreflang="ko" href="https://wrzxnx.github.io/cafbeat/ko/guides/import-coffee-photos/">
+  <link rel="alternate" hreflang="x-default" href="https://wrzxnx.github.io/cafbeat/guides/import-coffee-photos/">
+  <link rel="sitemap" type="application/xml" href="https://wrzxnx.github.io/cafbeat/sitemap.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CafBeat">
+  <meta property="og:title" content="사진첩에 모아 둔 컵 라벨로 월간 커피 기록 만들기 · CafBeat">
+  <meta property="og:description" content="CafBeat에서 컵 라벨 사진이나 주문 화면 캡처를 한 잔당 한 장씩 한 번에 2~20장까지 불러올 수 있어요. 한 잔씩 날짜와 음료를 확인하고 원하는 항목만 저장하세요. 해당 월의 앨범을 열면 마신 잔 수, 자주 마신 음료와 지출을 볼 수 있어요.">
+  <meta property="og:url" content="https://wrzxnx.github.io/cafbeat/ko/guides/import-coffee-photos/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://wrzxnx.github.io/cafbeat/assets/ko/album0.webp">
+  <meta property="og:image:alt" content="17일 동안 20잔을 기록한 2026년 11월 월간 앨범">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://wrzxnx.github.io/cafbeat/ko/guides/import-coffee-photos/","url":"https://wrzxnx.github.io/cafbeat/ko/guides/import-coffee-photos/","name":"사진첩에 모아 둔 컵 라벨로 월간 커피 기록 만들기 · CafBeat","description":"CafBeat에서 컵 라벨 사진이나 주문 화면 캡처를 한 잔당 한 장씩 한 번에 2~20장까지 불러올 수 있어요. 한 잔씩 날짜와 음료를 확인하고 원하는 항목만 저장하세요. 해당 월의 앨범을 열면 마신 잔 수, 자주 마신 음료와 지출을 볼 수 있어요.","inLanguage":"ko","about":{"@id":"https://wrzxnx.github.io/cafbeat/#app"},"breadcrumb":{"@id":"https://wrzxnx.github.io/cafbeat/ko/guides/import-coffee-photos/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://wrzxnx.github.io/cafbeat/ko/guides/import-coffee-photos/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"CafBeat","item":"https://wrzxnx.github.io/cafbeat/ko/"},{"@type":"ListItem","position":2,"name":"사진첩에서 한꺼번에 불러오기","item":"https://wrzxnx.github.io/cafbeat/ko/guides/import-coffee-photos/"}]}]}</script>
+
+  <link rel="icon" href="../../../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../../assets/style.css">
+  <noscript>
+    <style>
+      [data-play],[data-month],#menu,#monthly,.tabs,.ticket,.hint{display:none}
+      noscript audio{display:block;max-width:100%;margin:16px auto}
+    </style>
+  </noscript>
+  <script id="strings" type="application/json">{"root":"../../../","play":"미리 듣기","pause":"일시 정지","days":["월","화","수","목","금","토","일"],"error":"재생할 수 없어요. 다시 시도하거나 Safari에서 열어 주세요.","monthly":"한 달의 곡 듣기","close":"닫기"}</script>
+  <script defer src="../../../assets/site.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+    <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.1.8c.1 1.4-.5 2.9-1.4 4-1 1.1-2.2 1.8-3.6 1.7-.2-1.4.5-2.9 1.4-3.9.9-1 2.4-1.7 3.6-1.8ZM20.9 8.6a5.2 5.2 0 0 0-2.5 4.4 5.1 5.1 0 0 0 3.1 4.6c-.5 1.5-1.2 2.8-2.1 4-1 1.4-1.8 2.1-3.2 2.1-1.3 0-1.9-.9-3.9-.9-1.8 0-2.5.9-3.8.9-1.2 0-2.2-.9-3.2-2.3-2.1-2.8-3.6-8-1.6-11.5 1-1.8 2.9-3 4.9-3 1.5 0 2.8 1 3.8 1s2.8-1.2 4.5-1.1c.7 0 2.8.2 4 1.8Z"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4.6a2 2 0 0 1 3-1.8l12.6 7.5a2 2 0 0 1 0 3.4L8 21.2a2 2 0 0 1-3-1.8Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="5" stroke-linecap="round" d="M7.5 5v14m9-14v14"/></symbol>
+    <symbol id="waves" viewBox="0 0 32 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M2 10v4m5-8v12m5-15v18m5-14v10m5-12v14m5-10v6"/></symbol>
+    <symbol id="note" viewBox="0 0 44 48"><path fill="currentColor" d="M13 10Q13 7 16 7L39 2Q42 1 42 4V31C42 39 25 43 25 35Q25 27 37 27V12L18 16V38C18 46 1 49 1 41Q1 34 13 34Z"/></symbol>
+    <symbol id="spark" viewBox="0 0 30 38"><path fill="currentColor" d="M15 0C16 13 19 17 30 19C19 21 16 23 15 38C14 24 11 21 0 19C11 17 14 12 15 0Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="../../../ko/#top"><img src="../../../assets/icon.png" width="44" height="44" alt="">CafBeat</a>
+    <nav>
+      <a href="../../../ko/#listen" data-i="listen">커피 멜로디</a>
+      <a href="../../../ko/#features" data-i="features">주요 기능</a>
+      <a href="../../../ko/#support" data-i="support">고객 지원</a>
+    </nav>
+    <div class="actions">
+      <details id="language">
+        <summary class="language" aria-label="언어 · 한국어">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg>
+        <span id="language-name">한국어</span>
+        <svg viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg>
+        </summary>
+        <div class="choices"><a href="../../../guides/import-coffee-photos/" hreflang="en" lang="en">English</a>
+        <a href="../../../zh-Hans/guides/import-coffee-photos/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a href="../../../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-home>繁體中文 · 首頁</a>
+        <a href="../../../ja/" hreflang="ja" lang="ja" data-home>日本語 · ホーム</a>
+        <a href="../../../ko/guides/import-coffee-photos/" hreflang="ko" lang="ko" aria-current="page">한국어</a>
+        <a href="../../../th/" hreflang="th" lang="th" data-home>ภาษาไทย · หน้าหลัก</a></div>
+      </details>
+      <a class="download" href="https://apps.apple.com/app/id6826456574"><svg aria-hidden="true"><use href="#apple"/></svg><span data-i="download">다운로드</span></a>
+      <button id="menu" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴"><span></span><span></span></button>
+    </div>
+    <nav id="mobile-nav" hidden>
+      <a href="../../../ko/#listen" data-i="listen">커피 멜로디</a>
+      <a href="../../../ko/#features" data-i="features">주요 기능</a>
+      <a href="../../../ko/#support" data-i="support">고객 지원</a>
+    </nav>
+  </header>
+  <main class="guide" data-topic="import-coffee-photos">
+    <div class="wrap guide-top">
+      <div class="answer">
+        <div class="crumb"><a href="../../../ko/">CafBeat</a> <span aria-hidden="true">›</span> <a aria-current="page" href="#top">사진첩에서 한꺼번에 불러오기</a></div>
+        <h1>사진첩에 모아 둔 컵 라벨로 월간 커피 기록 만들기</h1>
+        <p>CafBeat에서 컵 라벨 사진이나 주문 화면 캡처를 한 잔당 한 장씩 한 번에 2~20장까지 불러올 수 있어요. 한 잔씩 날짜와 음료를 확인하고 원하는 항목만 저장하세요. 해당 월의 앨범을 열면 마신 잔 수, 자주 마신 음료와 지출을 볼 수 있어요.</p>
+        <div class="shortcuts"><a class="jump" href="#steps">일주일 동안 찍은 사진 세 장으로 시작하기 <span aria-hidden="true">↓</span></a><button type="button" data-month aria-haspopup="dialog"><svg aria-hidden="true"><use href="#play"/></svg>한 달의 곡 듣기</button></div>
+      </div>
+      <figure>
+        <div class="examples"><a href="../../../assets/ko/batch.webp" data-zoom aria-haspopup="dialog"><img src="../../../assets/ko/batch.webp" alt="10잔이 선택된 일괄 확인 화면과 10잔 저장 버튼"></a><a href="../../../assets/ko/album0.webp" data-zoom aria-haspopup="dialog"><img src="../../../assets/ko/album0.webp" alt="17일 동안 20잔을 기록한 2026년 11월 월간 앨범"></a></div>
+        <figcaption><strong>예시</strong> 일괄 확인 화면에는 10잔이 선택되어 있어요. 완성된 11월 앨범에는 17일 동안 마신 20잔이 담겨 있어요. 아래에서는 그중 세 잔만 골라 날짜를 고쳐 볼게요.</figcaption>
+      </figure>
+    </div>
+
+    <div class="wrap guide-body">
+      <section id="steps">
+        <h2>일주일 동안 찍은 사진 세 장으로 시작하기</h2>
+        <ol><li id="selection"><h3>사진 세 장 고르기</h3><p>홈에서 사진첩을 열고 그 주에 찍은 사진 세 장을 골라요. 같은 커피의 컵 라벨과 주문 화면이 모두 있다면 하나만 선택하세요.</p></li>
+          <li id="review"><h3>한 잔의 날짜 수정하기</h3><p>세 번째 커피를 11월 16일에 마셨는데 목록에는 17일로 표시됐다고 해 볼게요. 세 번째 항목을 눌러 16일로 바꾸고 음료, 시간과 가격도 확인하세요.</p></li>
+          <li id="save"><h3>선택한 세 잔 저장하기</h3><p>세 잔만 체크하고 아래에 ‘3잔 저장’이 보이면 눌러 주세요. 달력에서 16일을 열어 수정한 커피를 확인하세요.</p></li>
+          <li id="monthly-journal"><h3>11월 앨범 열기</h3><p>11월 리포트에서 월간 앨범을 열어 잔 수, 자주 마신 음료와 지출을 살펴보세요. 월간 멜로디를 재생하면 세 잔이 어느 날에 들어가는지 들을 수 있어요.</p></li></ol>
+        <div class="listen-note"><p>11월의 커피 20잔을 들어 보세요. 음악에 맞춰 달력의 표시가 하루씩 움직여요.</p>          <noscript><audio controls src="../../../assets/audio/month.wav" preload="none"></audio></noscript>
+          <button id="monthly" type="button" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#play"/></svg><span data-i="monthly">한 달의 곡 듣기</span><small>1:15</small></button></div>
+
+      </section>
+      <aside>
+        <h2>헷갈리기 쉬운 부분</h2>
+        <p>20장이 넘으면 나눠서 불러오세요. 마지막으로 저장한 날짜를 확인하고 중복 사진은 직접 빼 주세요. 가격이 빠졌다면 주문 내역을 보고 입력해야 지출 합계에 반영돼요.</p>
+
+        <h2>무료 기능과 Pro</h2>
+        <p>일괄 가져오기, 월간 앨범과 연감 전체 보기, 멜로디 재생과 클래식 이미지 저장은 무료예요. 책 전체를 PDF나 긴 이미지로 저장하려면 Pro가 필요해요.</p>
+        <a class="under" href="../../../ko/#faq-free">구독 옵션과 가격</a>
+        <a class="store" href="https://apps.apple.com/app/id6826456574"><svg aria-hidden="true"><use href="#apple"/></svg><span><small data-i="store">다운로드하기</small>App Store</span></a>
+      </aside>
+    </div>
+    <section class="wrap next">
+      <h2>이어서 읽기</h2>
+      <a href="../../../ko/guides/scan-coffee-label/">아이폰으로 컵 라벨을 찍어 커피를 기록하는 방법 <span aria-hidden="true">→</span></a>
+      <a href="../../../ko/guides/coffee-melody/">일주일 동안 마신 커피를 멜로디로 듣는 방법 <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <dialog id="viewer">
+    <div class="sheet">
+      <img alt="" src="../../../assets/icon.png">
+      <div id="calendar" hidden aria-hidden="true"></div>
+    </div>
+    <audio id="month-audio" controls preload="none" src="../../../assets/audio/month.wav" hidden></audio>
+    <button id="close" type="button" aria-label="닫기">×</button>
+  </dialog>
+  <footer class="wrap">
+    <a class="brand" href="../../../ko/#top"><img src="../../../assets/icon.png" width="35" height="35" alt="">CafBeat</a>
+    <small>© 2026 CafBeat · iPhone · iOS 18+</small>
+    <a data-i="privacy" href="https://wrzxnx.github.io/cafbeat-privacy/?lang=ko">개인정보 처리방침</a>
+    <a data-i="terms" href="https://wrzxnx.github.io/cafbeat-terms/?lang=ko">이용약관</a>
+    <a data-i="contact" href="mailto:wrzxnx@gmail.com">문의</a>
+    <div class="languages" role="navigation" aria-label="언어">
+      <a href="../../../guides/import-coffee-photos/" hreflang="en" lang="en">English</a>
+        <a href="../../../zh-Hans/guides/import-coffee-photos/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a href="../../../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-home>繁體中文 · 首頁</a>
+        <a href="../../../ja/" hreflang="ja" lang="ja" data-home>日本語 · ホーム</a>
+        <a href="../../../ko/guides/import-coffee-photos/" hreflang="ko" lang="ko" aria-current="page">한국어</a>
+        <a href="../../../th/" hreflang="th" lang="th" data-home>ภาษาไทย · หน้าหลัก</a>
+    </div>
+  </footer>
+</body>
+</html>

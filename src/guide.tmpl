@@ -1,0 +1,36 @@
+  <main class="guide" data-topic="{{topic}}">
+    <div class="wrap guide-top">
+      <div class="answer">
+        <div class="crumb"><a href="{{home}}">CafBeat</a> <span aria-hidden="true">›</span> <a aria-current="page" href="#top">{{topicName}}</a></div>
+        <h1>{{h1}}</h1>
+        <p>{{answer}}</p>
+        <div class="shortcuts"><a class="jump" href="#{{jumpTarget}}">{{subheading}} <span aria-hidden="true">↓</span></a>{{quickPlay}}</div>
+      </div>
+      <figure>
+        <div class="examples">{{images}}</div>
+        <figcaption><strong>{{sample}}</strong> {{example}}</figcaption>
+      </figure>
+    </div>
+    {{player}}
+    <div class="wrap guide-body">
+      <section id="steps">
+        <h2>{{subheading}}</h2>
+        <ol>{{steps}}</ol>
+        {{monthCopy}}
+        {{source}}
+      </section>
+      <aside>
+        <h2>{{tip}}</h2>
+        <p>{{pitfall}}</p>
+        {{photoLink}}
+        <h2>{{access}}</h2>
+        <p>{{limits}}</p>
+        <a class="under" href="{{home}}#faq-free">{{pricing}}</a>
+        {{storeButton}}
+      </aside>
+    </div>
+    <section class="wrap next">
+      <h2>{{next}}</h2>
+      {{related}}
+    </section>
+  </main>

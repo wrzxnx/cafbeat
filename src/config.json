@@ -1,0 +1,112 @@
+{
+  "siteOrigin": "https://wrzxnx.github.io",
+  "basePath": "/cafbeat/",
+  "guidePath": "guides/",
+  "languages": {
+    "en": {
+      "path": "",
+      "locale": "en_US",
+      "name": "English",
+      "home": "Home",
+      "aliases": [
+        "en",
+        "en-us",
+        "en-gb",
+        "en-au",
+        "en-ca"
+      ]
+    },
+    "zh-Hans": {
+      "path": "zh-Hans/",
+      "locale": "zh_CN",
+      "name": "简体中文",
+      "home": "首页",
+      "aliases": [
+        "zh",
+        "zh-cn",
+        "zh-hans",
+        "zh-sg",
+        "zh-hans-cn",
+        "zh-hans-sg"
+      ]
+    },
+    "zh-Hant": {
+      "path": "zh-Hant/",
+      "locale": "zh_TW",
+      "name": "繁體中文",
+      "home": "首頁",
+      "aliases": [
+        "zh-tw",
+        "zh-hk",
+        "zh-mo",
+        "zh-hant",
+        "zh-hant-tw",
+        "zh-hant-hk",
+        "zh-hant-mo"
+      ]
+    },
+    "ja": {
+      "path": "ja/",
+      "locale": "ja_JP",
+      "name": "日本語",
+      "home": "ホーム",
+      "aliases": [
+        "ja",
+        "ja-jp"
+      ]
+    },
+    "ko": {
+      "path": "ko/",
+      "locale": "ko_KR",
+      "name": "한국어",
+      "home": "홈",
+      "aliases": [
+        "ko",
+        "ko-kr"
+      ]
+    },
+    "th": {
+      "path": "th/",
+      "locale": "th_TH",
+      "name": "ภาษาไทย",
+      "home": "หน้าหลัก",
+      "aliases": [
+        "th",
+        "th-th"
+      ]
+    }
+  },
+  "guideLanguages": [
+    "en",
+    "zh-Hans",
+    "ko"
+  ],
+  "store": {
+    "defaultURL": "https://apps.apple.com/app/id6826456574",
+    "campaignURL": null,
+    "products": {
+      "Scan": {
+        "expectedID": "1ce1991c-add7-4e14-a0a9-1af3d75a0e46",
+        "verifiedURL": null
+      },
+      "Caffeine": {
+        "expectedID": "c65f6622-b390-497b-9218-5505ca5af5b2",
+        "verifiedURL": null
+      },
+      "Widgets": {
+        "expectedID": "4d254c26-df69-4a50-b38b-14126f841386",
+        "verifiedURL": null
+      }
+    },
+    "targets": {
+      "home": "default",
+      "scan-coffee-label": "Scan",
+      "import-coffee-photos": "Scan",
+      "coffee-melody": "default",
+      "caffeine-at-bedtime": "Caffeine",
+      "coffee-widget": "Widgets",
+      "story": "default"
+    }
+  },
+  "storyPath": "story/"
+}

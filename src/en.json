@@ -1,0 +1,171 @@
+{
+  "sample": "Example",
+  "tip": "What to watch for",
+  "access": "Free and Pro features",
+  "next": "Try another guide",
+  "apple": "Apple’s guide to adding widgets",
+  "pricing": "Plans and pricing",
+  "appleURL": "https://support.apple.com/en-us/118610",
+  "topics": {
+    "scan-coffee-label": {
+      "h1": "How to log a coffee from its cup label on iPhone",
+      "subheading": "From a label to your calendar",
+      "answer": "CafBeat uses your iPhone camera to read the brand, drink, size and time on a coffee label. Check the details, then save the cup to your calendar. You can also enter a drink by hand if it has no label.",
+      "steps": [
+        [
+          "Frame the label",
+          "Open the scanner on the CafBeat Home screen. Fit the café name, drink and time inside the frame. Your iPhone recognizes the text on the device."
+        ],
+        [
+          "Check the details",
+          "Here the Philz Coffee label says Mint Mojito, large and iced. Check the size against the label and compare the printed time of 2:12 PM with when you drank it."
+        ],
+        [
+          "Save the cup",
+          "If you actually drank it at 3 PM, change the time to 3 PM. Check the date, tap Save and find the Mint Mojito on that day in your calendar."
+        ]
+      ],
+      "example": "The number 108 on this label is the order number. Look just below the scanner frame for the drink name, Mint Mojito, and the time, 2:12 PM.",
+      "alts": [
+        "Philz Coffee label for a large iced Mint Mojito at 2:12 PM",
+        "CafBeat showing Mint Mojito and 2:12 PM under the same label"
+      ],
+      "tip": "Glare can hide a line on a curved cup. Turn it slightly or tilt the camera, then fill in any blanks. If the cup is gone, import the photo you already took.",
+      "access": "Scanning, manual entry and batch imports are free. Exporting your coffee melody as a video requires Pro."
+    },
+    "import-coffee-photos": {
+      "h1": "How to import old coffee photos into a monthly journal",
+      "subheading": "Add three photos from one week",
+      "answer": "You can build a monthly coffee journal from old photos in CafBeat. Choose 2 to 20 label photos or order screenshots, one per cup. Review each date and drink, save the entries you want, then open that month’s album to see cup counts, favorite drinks and spending.",
+      "steps": [
+        [
+          "Pick one photo per cup",
+          "Open the photo picker from Home. Select the three labels you saved that week. If you also have a screenshot of the same order, leave it out."
+        ],
+        [
+          "Fix the date on one cup",
+          "Say the third cup appears under November 17 but you drank it on November 16. Tap that row and change the date to the 16th. Check the drink, time and price."
+        ],
+        [
+          "Save your selection",
+          "Check only those three rows. Look for “Save 3 Cups” before tapping the button. Open November 16 in the calendar to check your correction."
+        ],
+        [
+          "Open the November album",
+          "In the November report, open the monthly album. Check your cup count, most frequent drinks and spending. Play the monthly melody to hear where those cups fit into the month."
+        ]
+      ],
+      "example": "The review screen shows a larger batch of 10 cups. The finished November album has 20 coffees across 17 days. Follow the steps with just three photos from one week.",
+      "alts": [
+        "Batch review with ten checked drinks and a Save 10 Cups button",
+        "November 2026 monthly album with 20 coffees across 17 days"
+      ],
+      "tip": "For more than 20 photos, start a new batch and check where you left off. Remove duplicates yourself and fill in missing prices from your receipts so the spending total includes those cups.",
+      "access": "Batch imports, full monthly and yearly books, listening and Classic images are free. Exporting an entire book as a PDF or one long image requires Pro.",
+      "month": "Play the 20 coffees in this November album. A marker follows the music through the calendar."
+    },
+    "coffee-melody": {
+      "h1": "How to turn a week of coffee into a melody",
+      "subheading": "Start with Tuesday’s second cup",
+      "answer": "CafBeat gives each cup in the score a note. The time you logged it affects the pitch, and a day with no entries becomes a rest. Play the weekly melody to hear seven days, or open the monthly report to hear a whole month.",
+      "steps": [
+        [
+          "Open a weekly report",
+          "Find the coffee melody in CafBeat. Read the dates from left to right. Cups in the same column belong to the same day."
+        ],
+        [
+          "Pick a cup in the player here",
+          "Tap Tuesday’s 3 PM cup to start there. Then try the 10:20 AM cup in the same column and listen for the change in pitch."
+        ],
+        [
+          "Switch instruments",
+          "Try piano, music box and acoustic guitar while the sample plays. Pause and press play again to pick up where you left off."
+        ],
+        [
+          "Listen for days off",
+          "Each day lasts four beats. A day without entries gives you four beats of silence. The nine-cup sample has an entry every day, so you hear all seven days."
+        ]
+      ],
+      "example": "The app screenshot shows a 10-cup week. The interactive sample uses a different week with nine cups. Monday’s single cup gets four beats. Tuesday’s 10:20 AM and 3 PM cups get two beats each. With sound off, follow the highlighted cups.",
+      "alts": [
+        "A weekly report showing ten cups arranged by day and time on a musical staff"
+      ],
+      "tip": "Several cups can share a day. Up to eight per day go into the score. Every cup still counts toward your totals.",
+      "access": "Weekly and monthly playback and Classic images are free. Saving a video with the music requires Pro.",
+      "month": "Go from seven days to thirty with this monthly melody of 20 coffees."
+    },
+    "caffeine-at-bedtime": {
+      "h1": "How to check your estimated caffeine at bedtime",
+      "subheading": "Compare two times for the same two drinks",
+      "answer": "CafBeat draws an estimated caffeine curve from the drinks and times you log. Set your usual bedtime to see the estimated amount left at that hour. Serving sizes and individual differences affect the result. Use the number as a rough guide.",
+      "steps": [
+        [
+          "Check the two entries",
+          "Review the drink, size and time for each cup. Use the time you had the coffee."
+        ],
+        [
+          "Set bedtime to 22:00",
+          "Change your bedtime in CafBeat settings. Return to the caffeine chart and find the vertical line. Read the estimate at the top right."
+        ],
+        [
+          "Compare with 23:30",
+          "Keep the same two drinks and other settings. Change only bedtime to 23:30, compare the two readings, then restore your usual bedtime."
+        ]
+      ],
+      "example": "With the same two coffees, the estimate is about 59 mg at 22:00 and 48 mg at 23:30. The vertical marker shows the chosen time on the yellow curve.These are estimates based on your entries and settings.",
+      "alts": [
+        "Chart with an estimated 59 mg at 22:00",
+        "Same two drinks with an estimated 48 mg at 23:30"
+      ],
+      "tip": "Using the order time can shift the curve if you drank your coffee later. Your phone cannot measure caffeine in your body or predict when you will fall asleep.",
+      "access": "Logging cups, checking the estimate and saving Classic images are free. Exporting a full book as a PDF or long image requires Pro."
+    },
+    "coffee-widget": {
+      "h1": "How to add a coffee calendar widget to your iPhone",
+      "subheading": "Choose the time span you want to see",
+      "answer": "Add a CafBeat widget to your iPhone Home Screen. Choose Today to check today’s coffee, the weekly calendar to compare days or the monthly calendar to spot patterns. Each dot represents one drink. Its color tells you the brand.",
+      "steps": [
+        [
+          "Edit the Home Screen",
+          "Touch and hold an empty area until the icons jiggle. Tap Edit in the upper left and choose Add Widget."
+        ],
+        [
+          "Find CafBeat",
+          "Search for CafBeat in the widget gallery. Tap it to see the available sizes."
+        ],
+        [
+          "Choose a view",
+          "Swipe through the previews. Choose Today for a quick look at your drink, the week for seven days or the month for a full calendar."
+        ],
+        [
+          "Place the widget",
+          "Tap Add Widget, drag it into position and tap Done. To change the look, check the widget styles in CafBeat."
+        ]
+      ],
+      "example": "Today shows a Honey Haze on the 21st. The week puts the 15th through the 21st in a single row. The month shows which November dates have a coffee.",
+      "alts": [
+        "Today widget with Honey Haze on the 21st",
+        "Week widget showing ten cups from the 15th to the 21st",
+        "November calendar widget with 15 coffees"
+      ],
+      "tip": "The big number on a cup is the date. Look for the total or count the dots to check cups. Matching dot colors indicate the same brand.",
+      "access": "Basic widgets are free. Pro adds cup designs, themes and widget styles. Options vary by region."
+    }
+  },
+  "story": {
+    "entry": "The story behind CafBeat",
+    "h1": "Why I turned a week of coffee into a melody",
+    "listen": "Hear seven days and nine cups",
+    "name": "The story behind CafBeat",
+    "answer": "I wanted to put the cup labels in my camera roll back on the days I drank each coffee. Then I started wondering what a whole week would sound like.",
+    "label": "Sample · 7 days, 9 cups",
+    "alt": "A cup of coffee at the center of a CafBeat vinyl record",
+    "paragraphs": [
+      "I’m an independent developer and I love coffee. When I pick up a cup, I often take a photo of the label. I always think I’ll remember this one. A few weeks later, it’s lost somewhere in my camera roll.",
+      "I wanted to put each photo back on the day I drank that coffee. I could turn to a Tuesday and see the latte I had in the morning and the second cup I ordered that afternoon. That’s why I started making CafBeat.",
+      "When I laid out a whole week, some cups sat close together. Sometimes a whole day stood empty between them. Looking at the cups dotted high and low across the page, I wondered what the week would sound like if each cup were a note.",
+      "In CafBeat, the time you drink a coffee sets its pitch. Two cups on the same day share that day’s four beats. On days with no entries, the music takes a rest.",
+      "Maybe you have a few cup labels tucked away in your photos, too. Put them back on their days and press play. Which cup do you remember?"
+    ]
+  }
+}

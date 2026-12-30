@@ -24,7 +24,7 @@ const translations = {
     "version": "CafBeat 2.0",
     "line1": "Your coffee,",
     "line2": "set to music.",
-    "intro": "CafBeat is a coffee diary for iPhone. Scan a cup label, check your estimated caffeine at bedtime and hear your week as a melody.",
+    "intro": "Scan a cup label or import photos you’ve saved. Check each drink, then play the melody your coffees made this week.",
     "store": "Download on the",
     "song": "Coffee week",
     "piano": "Piano",
@@ -74,7 +74,7 @@ const translations = {
       ],
       "free": [
         "What can I do for free?",
-        "Log cups, import photos in batches, play weekly and monthly melodies, read entire books and save Classic images. Pro adds video and book exports, more themes, cups and widgets. Choose monthly or yearly auto-renewal, or a lifetime purchase."
+        "Log cups, import photos in batches, play weekly and monthly melodies, read entire books and save Classic images. Pro adds video and book exports, more themes, cups and widgets. Choose monthly or yearly auto-renewal, or a lifetime purchase. Check your local App Store for prices."
       ],
       "export": [
         "How do I save a report?",
@@ -87,16 +87,40 @@ const translations = {
       "troubleshooting": [
         "What if my records won’t open?",
         "Keep the app installed. Unlock your iPhone, check available storage and try again. If the issue continues, email us your iOS version, app version and steps to reproduce it. Hide personal details in screenshots."
+      ],
+      "limit": [
+        "How many photos can I select at once?",
+        "Select up to 20 cup labels or order screenshots, one per drink. Split larger sets into batches."
+      ],
+      "empty": [
+        "What happens on days with no entries?",
+        "The music rests for four beats. Every day in the sample week above has a cup, so you hear a note each day."
+      ],
+      "recognition": [
+        "Where is the label text recognized?",
+        "Text recognition runs on your iPhone. You can fill in missing details or correct the result before saving."
       ]
     },
-    "title": "CafBeat 2.0 | Coffee log and caffeine tracker for iPhone",
+    "title": "CafBeat for iPhone — Scan Coffee Labels and Hear Your Week",
     "description": "Scan coffee labels, import up to 20 photos and estimate caffeine at bedtime. Play your week or month as music and review spending in CafBeat for iPhone.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
-    "contact": "Contact"
+    "contact": "Contact",
+    "guides": {
+      "scan-coffee-label": "Log a cup from its label",
+      "import-coffee-photos": "Import saved photos",
+      "album": "Import old photos and open your album",
+      "coffee-melody": "Play your weekly melody",
+      "caffeine-at-bedtime": "Check the bedtime estimate",
+      "coffee-widget": "Add a Home Screen widget",
+      "batchSteps": "See the steps for batch import"
+    },
+    "lastTitle": "Every cup is worth remembering.",
+    "lastCopy": "Start your coffee journal today and hear it come to life.",
+    "lastDownload": "Download CafBeat for free"
   },
   "zh-Hans": {
-    "title": "咖律 CafBeat 2.0｜iPhone 咖啡记录、咖啡因估算与咖啡乐章",
+    "title": "咖律 CafBeat｜iPhone 咖啡记录、杯贴识别与咖啡乐章",
     "menu": "菜单",
     "language": "语言",
     "close": "关闭",
@@ -107,7 +131,7 @@ const translations = {
     "version": "咖律 CafBeat 2.0",
     "line1": "把一周的咖啡，",
     "line2": "谱成一首曲子。",
-    "intro": "咖律是一款 iPhone 咖啡记录 App。拍下杯贴，看看睡前还剩多少咖啡因，再听听这一周的咖啡谱成了什么曲子。",
+    "intro": "拍下杯贴，核对后就能记一杯。相册里的旧照片也能批量补记。周末点一下播放，听听这一周的咖啡。",
     "store": "下载于",
     "play": "试听咖啡乐章",
     "pause": "暂停播放",
@@ -173,7 +197,7 @@ const translations = {
       ],
       "free": [
         "哪些功能可以免费使用？",
-        "记咖啡、批量导入、播放周乐章和月乐章、阅读完整月册和年册、保存经典主题图片都免费。咖律 Pro 可导出乐章视频、PDF 和长图，也有更多杯型、主题和小组件样式。可选按月或按年自动续费，也可以一次买断。"
+        "记咖啡、批量导入、播放周乐章和月乐章、阅读完整月册和年册、保存经典主题图片都免费。咖律 Pro 可导出乐章视频、PDF 和长图，也有更多杯型、主题和小组件样式。可选按月或按年自动续费，也可以一次买断。价格以当地 App Store 为准。"
       ],
       "export": [
         "怎样保存报告？",
@@ -186,9 +210,33 @@ const translations = {
       "troubleshooting": [
         "记录打不开怎么办？",
         "请先保留 App，解锁 iPhone 并检查剩余空间，然后重试。如仍无法打开，请邮件告知 iOS 版本、App 版本和出错步骤。请遮住截图中的个人信息。"
+      ],
+      "limit": [
+        "一次最多能选几张照片？",
+        "一次最多选 20 张杯贴照片或订单截图。每杯选一张，超过 20 张就分批导入。"
+      ],
+      "empty": [
+        "没记录的日子会怎样？",
+        "那一天的四拍留作停顿。上方试听的一周每天都有记录，所以每天都能听到音符。"
+      ],
+      "recognition": [
+        "杯贴文字在哪里识别？",
+        "文字识别在 iPhone 上完成。保存前可以手动补全或修改识别结果。"
       ]
     },
-    "description": "用咖律 CafBeat 2.0 扫描杯贴或一次导入最多 20 张照片，估算睡前咖啡因。免费试听周乐章和月乐章，翻看咖啡月册、年册和消费统计。支持 iOS 18 及以上版本。"
+    "description": "用咖律 CafBeat 2.0 扫描杯贴或一次导入最多 20 张照片，估算睡前咖啡因。免费试听周乐章和月乐章，翻看咖啡月册、年册和消费统计。支持 iOS 18 及以上版本。",
+    "guides": {
+      "scan-coffee-label": "拍杯贴记一杯",
+      "import-coffee-photos": "从相册批量补记",
+      "album": "补记旧照片，查看月册",
+      "coffee-melody": "看看咖啡怎样变成旋律",
+      "caffeine-at-bedtime": "如何看懂睡前估算值",
+      "coffee-widget": "查看小组件添加步骤",
+      "batchSteps": "查看批量补记步骤"
+    },
+    "lastTitle": "每一杯咖啡，都值得被记住。",
+    "lastCopy": "从今天开始，听见属于你的咖啡日记。",
+    "lastDownload": "免费下载 CafBeat"
   },
   "zh-Hant": {
     "title": "咖律 CafBeat 2.0｜iPhone 咖啡紀錄、咖啡因估算與咖啡樂章",
@@ -202,7 +250,7 @@ const translations = {
     "version": "咖律 CafBeat 2.0",
     "line1": "把一週的咖啡，",
     "line2": "譜成一首曲子。",
-    "intro": "咖律是一款 iPhone 咖啡紀錄 App。拍下杯貼，看看睡前還剩多少咖啡因，再聽聽這週的咖啡譜成了什麼曲子。",
+    "intro": "拍下杯貼，確認後就能記一杯。相簿裡的舊照片也能一次補登。週末按下播放，聽聽這週的咖啡。",
     "store": "下載於",
     "play": "試聽咖啡樂章",
     "pause": "暫停播放",
@@ -268,7 +316,7 @@ const translations = {
       ],
       "free": [
         "哪些功能可以免費使用？",
-        "記錄咖啡、批次匯入、播放每週和每月樂章、閱讀完整月冊和年冊、儲存經典主題圖片都免費。咖律 Pro 可匯出樂章影片、PDF 和長圖，還有更多杯型、主題和小工具樣式。可選按月或按年自動續訂，也能一次買斷。"
+        "記錄咖啡、批次匯入、播放每週和每月樂章、閱讀完整月冊和年冊、儲存經典主題圖片都免費。咖律 Pro 可匯出樂章影片、PDF 和長圖，還有更多杯型、主題和小工具樣式。可選按月或按年自動續訂，也能一次買斷。價格以當地 App Store 為準。"
       ],
       "export": [
         "如何儲存報告？",
@@ -281,9 +329,33 @@ const translations = {
       "troubleshooting": [
         "無法開啟紀錄怎麼辦？",
         "請勿刪除 App。解鎖 iPhone 並檢查剩餘空間後再試。若仍無法開啟，請來信提供 iOS 版本、App 版本及發生問題的步驟。請遮蔽截圖中的個人資訊。"
+      ],
+      "limit": [
+        "一次最多能選幾張照片？",
+        "每杯選一張杯貼或訂單截圖，每次最多 20 張。更多照片可以分批匯入。"
+      ],
+      "empty": [
+        "沒有紀錄的日子會怎樣？",
+        "當天的四拍會休息。上面的試聽範例每天都有紀錄，所以每天都聽得到音符。"
+      ],
+      "recognition": [
+        "杯貼文字在哪裡辨識？",
+        "文字辨識在 iPhone 上完成。儲存前可以手動補齊或修正內容。"
       ]
     },
-    "description": "用咖律 CafBeat 2.0 掃描杯貼或一次匯入最多 20 張照片，估算睡前咖啡因。免費試聽每週和每月的樂章，翻閱月冊、年冊和消費統計。支援 iOS 18 以上版本。"
+    "description": "用咖律 CafBeat 2.0 掃描杯貼或一次匯入最多 20 張照片，估算睡前咖啡因。免費試聽每週和每月的樂章，翻閱月冊、年冊和消費統計。支援 iOS 18 以上版本。",
+    "guides": {
+      "scan-coffee-label": "拍杯貼記一杯",
+      "import-coffee-photos": "從相簿批次補登",
+      "album": "開啟每月相簿",
+      "coffee-melody": "聽懂一週的咖啡",
+      "caffeine-at-bedtime": "查看睡前估計值",
+      "coffee-widget": "加入主畫面小工具"
+    },
+    "fallback": "英文教學",
+    "lastTitle": "每一杯咖啡，都值得被記住。",
+    "lastCopy": "從今天開始，聽見屬於你的咖啡日記。",
+    "lastDownload": "免費下載 CafBeat"
   },
   "ja": {
     "title": "CafBeat 2.0｜iPhoneのコーヒー記録・カフェイン管理アプリ",
@@ -297,7 +369,7 @@ const translations = {
     "version": "CafBeat 2.0",
     "line1": "一週間のコーヒーを",
     "line2": "ひとつの曲に。",
-    "intro": "CafBeatはiPhoneのコーヒー日記アプリ。ラベルを撮って記録し、寝る頃に残るカフェインの目安を確認。一週間の記録を曲にして聴けます。",
+    "intro": "カップのラベルを撮り、内容を確認して一杯を記録。撮りためた写真もまとめて取り込めます。週末には再生ボタンを押して、一週間のコーヒーを聴いてみましょう。",
     "store": "ダウンロードは",
     "play": "試聴する",
     "pause": "一時停止",
@@ -363,7 +435,7 @@ const translations = {
       ],
       "free": [
         "無料で使える機能は？",
-        "コーヒーの記録、一括読み込み、週と月の曲の再生、月間アルバムと年鑑の閲覧、クラシック画像の保存は無料です。Pro では動画や PDF、縦長画像の保存ができ、カップやテーマ、ウィジェットの種類も増えます。月額・年額の自動更新、または買い切りから選べます。"
+        "コーヒーの記録、一括読み込み、週と月の曲の再生、月間アルバムと年鑑の閲覧、クラシック画像の保存は無料です。Pro では動画や PDF、縦長画像の保存ができ、カップやテーマ、ウィジェットの種類も増えます。月額・年額の自動更新、または買い切りから選べます。価格はお住まいの地域のApp Storeでご確認ください。"
       ],
       "export": [
         "レポートを保存するには？",
@@ -376,12 +448,36 @@ const translations = {
       "troubleshooting": [
         "記録が開けないときは？",
         "アプリを削除せず、iPhone のロックを解除して空き容量を確認し、もう一度お試しください。解決しない場合は iOS とアプリのバージョン、操作手順をメールでお知らせください。画像の個人情報は隠してください。"
+      ],
+      "limit": [
+        "一度に何枚まで選べますか？",
+        "ラベルの写真や注文画面のスクリーンショットを一杯につき1枚、最大20枚まで選べます。多い場合は分けて取り込みます。"
+      ],
+      "empty": [
+        "記録のない日はどうなりますか？",
+        "その日は4拍分の休符になります。上の試聴例には毎日記録があるので、すべての日に音が入っています。"
+      ],
+      "recognition": [
+        "ラベルの文字はどこで読み取りますか？",
+        "文字認識はお使いのiPhone上で行われます。保存前に内容を追加、修正できます。"
       ]
     },
-    "description": "CafBeatでカップのラベルを読み取り、注文画面や写真を一度に20枚まで取り込み。就寝時のカフェインの目安やコーヒー代を確認し、週と月のメロディーを無料で楽しめます。iOS 18以降に対応。"
+    "description": "CafBeatでカップのラベルを読み取り、注文画面や写真を一度に20枚まで取り込み。就寝時のカフェインの目安やコーヒー代を確認し、週と月のメロディーを無料で楽しめます。iOS 18以降に対応。",
+    "guides": {
+      "scan-coffee-label": "ラベルを撮って一杯を記録",
+      "import-coffee-photos": "写真をまとめて読み込む",
+      "album": "月間アルバムを開く",
+      "coffee-melody": "一週間の曲を聴く",
+      "caffeine-at-bedtime": "就寝時の推定量を見る",
+      "coffee-widget": "ウィジェットを追加"
+    },
+    "fallback": "英語ガイド",
+    "lastTitle": "一杯ごとの思い出を、いつまでも。",
+    "lastCopy": "今日から、あなただけのコーヒー日記を音にしてみませんか。",
+    "lastDownload": "CafBeat を無料でダウンロード"
   },
   "ko": {
-    "title": "CafBeat 2.0 | 아이폰 커피 기록과 카페인 관리 앱",
+    "title": "CafBeat｜아이폰 커피 기록, 컵 라벨 스캔과 커피 멜로디",
     "menu": "메뉴",
     "language": "언어",
     "close": "닫기",
@@ -392,7 +488,7 @@ const translations = {
     "version": "CafBeat 2.0",
     "line1": "일주일의 커피가",
     "line2": "한 곡의 음악으로",
-    "intro": "CafBeat는 아이폰에서 쓰는 커피 일기예요. 컵 라벨을 찍어 기록하고, 잠들 때 남을 카페인을 확인하고, 한 주의 커피를 음악으로 들어 보세요.",
+    "intro": "컵에 붙은 주문 라벨을 찍고 내용을 확인하면 한 잔이 기록돼요. 사진첩에 모아 둔 라벨도 한 번에 불러올 수 있어요. 주말에는 이번 주에 마신 커피를 멜로디로 들어 보세요.",
     "store": "다운로드하기",
     "play": "미리 듣기",
     "pause": "일시 정지",
@@ -458,7 +554,7 @@ const translations = {
       ],
       "free": [
         "어디까지 무료인가요?",
-        "커피 기록, 일괄 가져오기, 주간 및 월간 곡 재생, 월간 앨범과 연감 전체 열람, 클래식 이미지 저장은 무료예요. Pro에서는 동영상, PDF, 긴 이미지 저장과 더 다양한 컵, 테마, 위젯을 이용할 수 있어요. 월간 또는 연간 자동 갱신 구독과 평생 이용권 중에서 선택하세요."
+        "커피 기록, 일괄 가져오기, 주간 및 월간 곡 재생, 월간 앨범과 연감 전체 열람, 클래식 이미지 저장은 무료예요. Pro에서는 동영상, PDF, 긴 이미지 저장과 더 다양한 컵, 테마, 위젯을 이용할 수 있어요. 월간 또는 연간 자동 갱신 구독과 평생 이용권 중에서 선택하세요. 가격은 현지 App Store에서 확인하세요."
       ],
       "export": [
         "리포트는 어떻게 저장하나요?",
@@ -471,9 +567,33 @@ const translations = {
       "troubleshooting": [
         "기록이 열리지 않으면 어떻게 하나요?",
         "앱을 삭제하지 마세요. iPhone 잠금을 해제하고 저장 공간을 확인한 뒤 다시 시도하세요. 문제가 계속되면 iOS와 앱 버전, 문제 발생 과정을 이메일로 알려 주세요. 화면 캡처에서 개인 정보는 가려 주세요."
+      ],
+      "limit": [
+        "사진은 한 번에 몇 장까지 선택할 수 있나요?",
+        "컵 라벨 사진이나 주문 화면을 한 잔당 한 장씩 최대 20장까지 선택할 수 있어요. 더 많다면 나눠서 불러오세요."
+      ],
+      "empty": [
+        "기록이 없는 날은 어떻게 들리나요?",
+        "그날은 네 박자를 쉬어요. 위에 있는 예시에는 매일 기록이 있어서 하루도 빠짐없이 음이 들려요."
+      ],
+      "recognition": [
+        "컵 라벨의 글자는 어디에서 인식하나요?",
+        "글자 인식은 iPhone에서 처리해요. 빠진 내용이나 잘못 읽은 부분은 저장 전에 직접 고칠 수 있어요."
       ]
     },
-    "description": "CafBeat에서 커피 라벨을 스캔하고 사진과 주문 화면을 한 번에 20장까지 가져오세요. 취침 시 예상 카페인 잔여량과 커피 지출을 확인하고 주간 및 월간 멜로디를 무료로 들어 보세요. iOS 18 이상 지원."
+    "description": "CafBeat에서 커피 라벨을 스캔하고 사진과 주문 화면을 한 번에 20장까지 가져오세요. 취침 시 예상 카페인 잔여량과 커피 지출을 확인하고 주간 및 월간 멜로디를 무료로 들어 보세요. iOS 18 이상 지원.",
+    "guides": {
+      "scan-coffee-label": "컵 라벨로 한 잔 기록하기",
+      "import-coffee-photos": "사진첩에서 한꺼번에 불러오기",
+      "album": "지난 사진으로 월간 앨범 만들기",
+      "coffee-melody": "커피 멜로디 들어 보기",
+      "caffeine-at-bedtime": "취침 시 추정량 확인하기",
+      "coffee-widget": "홈 화면에 위젯 추가하기",
+      "batchSteps": "사진 여러 장 불러오는 방법 보기"
+    },
+    "lastTitle": "커피 한 잔마다 기억하고 싶은 순간이 있어요.",
+    "lastCopy": "오늘부터 나만의 커피 일기를 멜로디로 들어 보세요.",
+    "lastDownload": "CafBeat 무료 다운로드"
   },
   "th": {
     "title": "CafBeat 2.0 | แอปบันทึกกาแฟและติดตามคาเฟอีนบน iPhone",
@@ -487,7 +607,7 @@ const translations = {
     "version": "CafBeat 2.0",
     "line1": "กาแฟทั้งสัปดาห์",
     "line2": "กลายเป็นบทเพลง",
-    "intro": "CafBeat คือไดอารีกาแฟบน iPhone ถ่ายรูปฉลากแก้ว ดูค่าประมาณคาเฟอีนก่อนนอน แล้วฟังเพลงจากกาแฟที่ดื่มตลอดสัปดาห์",
+    "intro": "ถ่ายรูปฉลากข้างแก้วแล้วตรวจข้อมูลก่อนบันทึก นำเข้ารูปเก่าจากอัลบั้มได้ครั้งละหลายรูป พอถึงวันหยุด ลองกดเล่นเพื่อฟังทำนองจากกาแฟตลอดสัปดาห์",
     "store": "ดาวน์โหลดบน",
     "play": "ลองฟังเพลง",
     "pause": "หยุดชั่วคราว",
@@ -553,7 +673,7 @@ const translations = {
       ],
       "free": [
         "ใช้งานอะไรได้ฟรีบ้าง",
-        "บันทึกกาแฟ นำเข้าหลายรูป ฟังเพลงรายสัปดาห์และรายเดือน อ่านอัลบั้มทุกหน้า และบันทึกภาพธีมคลาสสิกได้ฟรี Pro เพิ่มการส่งออกวิดีโอ PDF และภาพยาว พร้อมทรงแก้ว ธีม และวิดเจ็ตเพิ่มเติม เลือกสมัครรายเดือนหรือรายปีแบบต่ออายุอัตโนมัติ หรือซื้อขาดครั้งเดียว"
+        "บันทึกกาแฟ นำเข้าหลายรูป ฟังเพลงรายสัปดาห์และรายเดือน อ่านอัลบั้มทุกหน้า และบันทึกภาพธีมคลาสสิกได้ฟรี Pro เพิ่มการส่งออกวิดีโอ PDF และภาพยาว พร้อมทรงแก้ว ธีม และวิดเจ็ตเพิ่มเติม เลือกสมัครรายเดือนหรือรายปีแบบต่ออายุอัตโนมัติ หรือซื้อขาดครั้งเดียว ดูราคาจาก App Store ในภูมิภาคของคุณ"
       ],
       "export": [
         "จะบันทึกรายงานได้อย่างไร",
@@ -566,9 +686,33 @@ const translations = {
       "troubleshooting": [
         "หากเปิดบันทึกไม่ได้ควรทำอย่างไร",
         "อย่าลบแอป ปลดล็อก iPhone ตรวจสอบพื้นที่ว่างแล้วลองอีกครั้ง หากยังมีปัญหา โปรดส่งอีเมลแจ้งเวอร์ชัน iOS เวอร์ชันแอป และขั้นตอนที่ทำให้เกิดปัญหา กรุณาปิดบังข้อมูลส่วนบุคคลในภาพหน้าจอ"
+      ],
+      "limit": [
+        "เลือกรูปได้ครั้งละกี่รูป",
+        "เลือกได้สูงสุด 20 รูปต่อครั้ง ใช้รูปฉลากหรือภาพหน้าจอคำสั่งซื้อหนึ่งรูปต่อแก้ว หากมีมากกว่านี้ให้แบ่งเป็นชุด"
+      ],
+      "empty": [
+        "วันที่ไม่ได้บันทึกจะเป็นอย่างไร",
+        "เพลงจะเว้นช่วงเงียบสี่จังหวะในวันนั้น ตัวอย่างด้านบนมีบันทึกทุกวันจึงได้ยินเสียงโน้ตทุกวัน"
+      ],
+      "recognition": [
+        "อ่านข้อความบนฉลากที่ไหน",
+        "ระบบอ่านข้อความบน iPhone ของคุณ แก้ไขหรือเติมข้อมูลที่ขาดได้ก่อนบันทึก"
       ]
     },
-    "description": "สแกนฉลากกาแฟ นำเข้ารูปหรือภาพคำสั่งซื้อได้ครั้งละ 20 รูป ดูค่าประมาณคาเฟอีนก่อนนอนและค่าใช้จ่าย ฟังเพลงประจำสัปดาห์และเดือนฟรีบน iPhone ที่ใช้ iOS 18 ขึ้นไป"
+    "description": "สแกนฉลากกาแฟ นำเข้ารูปหรือภาพคำสั่งซื้อได้ครั้งละ 20 รูป ดูค่าประมาณคาเฟอีนก่อนนอนและค่าใช้จ่าย ฟังเพลงประจำสัปดาห์และเดือนฟรีบน iPhone ที่ใช้ iOS 18 ขึ้นไป",
+    "guides": {
+      "scan-coffee-label": "ถ่ายฉลากเพื่อบันทึกกาแฟ",
+      "import-coffee-photos": "นำเข้าหลายรูปพร้อมกัน",
+      "album": "เปิดอัลบั้มรายเดือน",
+      "coffee-melody": "ฟังเพลงประจำสัปดาห์",
+      "caffeine-at-bedtime": "ดูค่าประมาณก่อนนอน",
+      "coffee-widget": "เพิ่มวิดเจ็ตบนหน้าจอโฮม"
+    },
+    "fallback": "คู่มือภาษาอังกฤษ",
+    "lastTitle": "กาแฟทุกแก้วมีเรื่องราวให้จดจำ",
+    "lastCopy": "เริ่มบันทึกกาแฟวันนี้ แล้วฟังเรื่องราวของคุณผ่านเสียงเพลง",
+    "lastDownload": "ดาวน์โหลด CafBeat ฟรี"
   }
 };
 if (typeof module !== "undefined") module.exports = translations;

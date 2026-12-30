@@ -1,0 +1,14 @@
+  <main class="story wrap">
+    <div class="crumb"><a href="{{home}}">CafBeat</a> <span aria-hidden="true">›</span> <a aria-current="page" href="#top">{{name}}</a></div>
+    <h1>{{h1}}</h1>
+    <img class="story-vinyl" src="{{root}}assets/vinyl.webp" alt="{{alt}}" width="1080" height="1080">
+    <div class="letter">
+      {{paragraphs}}
+    </div>
+    <a class="story-listen" href="{{home}}#listen">
+      <span class="disc"><svg aria-hidden="true"><use href="#play"/></svg></span>
+      <span><small>{{label}}</small>{{listen}} <span aria-hidden="true">→</span></span>
+    </a>
+    <div class="guide-links">{{links}}</div>
+    {{storeButton}}
+  </main>

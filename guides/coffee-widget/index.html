@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fcf8ef">
+  <title>How to add a coffee calendar widget to your iPhone · CafBeat</title>
+  <meta name="description" content="Add a CafBeat widget to your iPhone Home Screen. Choose Today to check today’s coffee, the weekly calendar to compare days or the monthly calendar to spot patterns. Each dot represents one drink. Its color tells you the brand.">
+  <link rel="canonical" href="https://wrzxnx.github.io/cafbeat/guides/coffee-widget/">
+  <link rel="alternate" hreflang="en" href="https://wrzxnx.github.io/cafbeat/guides/coffee-widget/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://wrzxnx.github.io/cafbeat/zh-Hans/guides/coffee-widget/">
+  <link rel="alternate" hreflang="ko" href="https://wrzxnx.github.io/cafbeat/ko/guides/coffee-widget/">
+  <link rel="alternate" hreflang="x-default" href="https://wrzxnx.github.io/cafbeat/guides/coffee-widget/">
+  <link rel="sitemap" type="application/xml" href="https://wrzxnx.github.io/cafbeat/sitemap.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CafBeat">
+  <meta property="og:title" content="How to add a coffee calendar widget to your iPhone · CafBeat">
+  <meta property="og:description" content="Add a CafBeat widget to your iPhone Home Screen. Choose Today to check today’s coffee, the weekly calendar to compare days or the monthly calendar to spot patterns. Each dot represents one drink. Its color tells you the brand.">
+  <meta property="og:url" content="https://wrzxnx.github.io/cafbeat/guides/coffee-widget/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://wrzxnx.github.io/cafbeat/assets/en/mo0.webp">
+  <meta property="og:image:alt" content="November calendar widget with 15 coffees">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://wrzxnx.github.io/cafbeat/guides/coffee-widget/","url":"https://wrzxnx.github.io/cafbeat/guides/coffee-widget/","name":"How to add a coffee calendar widget to your iPhone · CafBeat","description":"Add a CafBeat widget to your iPhone Home Screen. Choose Today to check today’s coffee, the weekly calendar to compare days or the monthly calendar to spot patterns. Each dot represents one drink. Its color tells you the brand.","inLanguage":"en","about":{"@id":"https://wrzxnx.github.io/cafbeat/#app"},"breadcrumb":{"@id":"https://wrzxnx.github.io/cafbeat/guides/coffee-widget/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://wrzxnx.github.io/cafbeat/guides/coffee-widget/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"CafBeat","item":"https://wrzxnx.github.io/cafbeat/"},{"@type":"ListItem","position":2,"name":"Add a Home Screen widget","item":"https://wrzxnx.github.io/cafbeat/guides/coffee-widget/"}]}]}</script>
+
+  <link rel="icon" href="../../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <noscript>
+    <style>
+      [data-play],[data-month],#menu,#monthly,.tabs,.ticket,.hint{display:none}
+      noscript audio{display:block;max-width:100%;margin:16px auto}
+    </style>
+  </noscript>
+  <script id="strings" type="application/json">{"root":"../../","play":"Play a sample","pause":"Pause","days":["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],"error":"Couldn’t play the sample. Try again or open this page in Safari.","monthly":"Play a month","close":"Close"}</script>
+  <script defer src="../../assets/site.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+    <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.1.8c.1 1.4-.5 2.9-1.4 4-1 1.1-2.2 1.8-3.6 1.7-.2-1.4.5-2.9 1.4-3.9.9-1 2.4-1.7 3.6-1.8ZM20.9 8.6a5.2 5.2 0 0 0-2.5 4.4 5.1 5.1 0 0 0 3.1 4.6c-.5 1.5-1.2 2.8-2.1 4-1 1.4-1.8 2.1-3.2 2.1-1.3 0-1.9-.9-3.9-.9-1.8 0-2.5.9-3.8.9-1.2 0-2.2-.9-3.2-2.3-2.1-2.8-3.6-8-1.6-11.5 1-1.8 2.9-3 4.9-3 1.5 0 2.8 1 3.8 1s2.8-1.2 4.5-1.1c.7 0 2.8.2 4 1.8Z"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4.6a2 2 0 0 1 3-1.8l12.6 7.5a2 2 0 0 1 0 3.4L8 21.2a2 2 0 0 1-3-1.8Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="5" stroke-linecap="round" d="M7.5 5v14m9-14v14"/></symbol>
+    <symbol id="waves" viewBox="0 0 32 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M2 10v4m5-8v12m5-15v18m5-14v10m5-12v14m5-10v6"/></symbol>
+    <symbol id="note" viewBox="0 0 44 48"><path fill="currentColor" d="M13 10Q13 7 16 7L39 2Q42 1 42 4V31C42 39 25 43 25 35Q25 27 37 27V12L18 16V38C18 46 1 49 1 41Q1 34 13 34Z"/></symbol>
+    <symbol id="spark" viewBox="0 0 30 38"><path fill="currentColor" d="M15 0C16 13 19 17 30 19C19 21 16 23 15 38C14 24 11 21 0 19C11 17 14 12 15 0Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="../../?lang=en#top"><img src="../../assets/icon.png" width="44" height="44" alt="">CafBeat</a>
+    <nav>
+      <a href="../../?lang=en#listen" data-i="listen">Coffee melody</a>
+      <a href="../../?lang=en#features" data-i="features">Features</a>
+      <a href="../../?lang=en#support" data-i="support">Support</a>
+    </nav>
+    <div class="actions">
+      <details id="language">
+        <summary class="language" aria-label="Language · English">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg>
+        <span id="language-name">English</span>
+        <svg viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg>
+        </summary>
+        <div class="choices"><a href="../../guides/coffee-widget/" hreflang="en" lang="en" aria-current="page">English</a>
+        <a href="../../zh-Hans/guides/coffee-widget/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a href="../../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-home>繁體中文 · 首頁</a>
+        <a href="../../ja/" hreflang="ja" lang="ja" data-home>日本語 · ホーム</a>
+        <a href="../../ko/guides/coffee-widget/" hreflang="ko" lang="ko">한국어</a>
+        <a href="../../th/" hreflang="th" lang="th" data-home>ภาษาไทย · หน้าหลัก</a></div>
+      </details>
+      <a class="download" href="https://apps.apple.com/app/id6826456574"><svg aria-hidden="true"><use href="#apple"/></svg><span data-i="download">Download</span></a>
+      <button id="menu" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span></span><span></span></button>
+    </div>
+    <nav id="mobile-nav" hidden>
+      <a href="../../?lang=en#listen" data-i="listen">Coffee melody</a>
+      <a href="../../?lang=en#features" data-i="features">Features</a>
+      <a href="../../?lang=en#support" data-i="support">Support</a>
+    </nav>
+  </header>
+  <main class="guide" data-topic="coffee-widget">
+    <div class="wrap guide-top">
+      <div class="answer">
+        <div class="crumb"><a href="../../?lang=en">CafBeat</a> <span aria-hidden="true">›</span> <a aria-current="page" href="#top">Add a Home Screen widget</a></div>
+        <h1>How to add a coffee calendar widget to your iPhone</h1>
+        <p>Add a CafBeat widget to your iPhone Home Screen. Choose Today to check today’s coffee, the weekly calendar to compare days or the monthly calendar to spot patterns. Each dot represents one drink. Its color tells you the brand.</p>
+        <div class="shortcuts"><a class="jump" href="#steps">Choose the time span you want to see <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <figure>
+        <div class="examples"><a href="../../assets/en/day1.webp" data-zoom aria-haspopup="dialog"><img src="../../assets/en/day1.webp" alt="Today widget with Honey Haze on the 21st"></a><a href="../../assets/en/wk1.webp" data-zoom aria-haspopup="dialog"><img src="../../assets/en/wk1.webp" alt="Week widget showing ten cups from the 15th to the 21st"></a><a href="../../assets/en/mo0.webp" data-zoom aria-haspopup="dialog"><img src="../../assets/en/mo0.webp" alt="November calendar widget with 15 coffees"></a></div>
+        <figcaption><strong>Example</strong> Today shows a Honey Haze on the 21st. The week puts the 15th through the 21st in a single row. The month shows which November dates have a coffee.</figcaption>
+      </figure>
+    </div>
+
+    <div class="wrap guide-body">
+      <section id="steps">
+        <h2>Choose the time span you want to see</h2>
+        <ol><li id="edit"><h3>Edit the Home Screen</h3><p>Touch and hold an empty area until the icons jiggle. Tap Edit in the upper left and choose Add Widget.</p></li>
+          <li><h3>Find CafBeat</h3><p>Search for CafBeat in the widget gallery. Tap it to see the available sizes.</p></li>
+          <li><h3>Choose a view</h3><p>Swipe through the previews. Choose Today for a quick look at your drink, the week for seven days or the month for a full calendar.</p></li>
+          <li><h3>Place the widget</h3><p>Tap Add Widget, drag it into position and tap Done. To change the look, check the widget styles in CafBeat.</p></li></ol>
+
+        <a class="under" href="https://support.apple.com/en-us/118610">Apple’s guide to adding widgets ↗</a>
+      </section>
+      <aside>
+        <h2>What to watch for</h2>
+        <p>The big number on a cup is the date. Look for the total or count the dots to check cups. Matching dot colors indicate the same brand.</p>
+
+        <h2>Free and Pro features</h2>
+        <p>Basic widgets are free. Pro adds cup designs, themes and widget styles. Options vary by region.</p>
+        <a class="under" href="../../?lang=en#faq-free">Plans and pricing</a>
+        <a class="store" href="https://apps.apple.com/app/id6826456574"><svg aria-hidden="true"><use href="#apple"/></svg><span><small data-i="store">Download on the</small>App Store</span></a>
+      </aside>
+    </div>
+    <section class="wrap next">
+      <h2>Try another guide</h2>
+      <a href="../../guides/scan-coffee-label/">How to log a coffee from its cup label on iPhone <span aria-hidden="true">→</span></a>
+      <a href="../../guides/caffeine-at-bedtime/">How to check your estimated caffeine at bedtime <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <dialog id="viewer">
+    <div class="sheet">
+      <img alt="" src="../../assets/icon.png">
+      <div id="calendar" hidden aria-hidden="true"></div>
+    </div>
+
+    <button id="close" type="button" aria-label="Close">×</button>
+  </dialog>
+  <footer class="wrap">
+    <a class="brand" href="../../?lang=en#top"><img src="../../assets/icon.png" width="35" height="35" alt="">CafBeat</a>
+    <small>© 2026 CafBeat · iPhone · iOS 18+</small>
+    <a data-i="privacy" href="https://wrzxnx.github.io/cafbeat-privacy/?lang=en">Privacy Policy</a>
+    <a data-i="terms" href="https://wrzxnx.github.io/cafbeat-terms/?lang=en">Terms of Use</a>
+    <a data-i="contact" href="mailto:wrzxnx@gmail.com">Contact</a>
+    <div class="languages" role="navigation" aria-label="Language">
+      <a href="../../guides/coffee-widget/" hreflang="en" lang="en" aria-current="page">English</a>
+        <a href="../../zh-Hans/guides/coffee-widget/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a href="../../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-home>繁體中文 · 首頁</a>
+        <a href="../../ja/" hreflang="ja" lang="ja" data-home>日本語 · ホーム</a>
+        <a href="../../ko/guides/coffee-widget/" hreflang="ko" lang="ko">한국어</a>
+        <a href="../../th/" hreflang="th" lang="th" data-home>ภาษาไทย · หน้าหลัก</a>
+    </div>
+  </footer>
+</body>
+</html>

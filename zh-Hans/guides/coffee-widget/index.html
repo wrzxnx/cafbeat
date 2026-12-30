@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fcf8ef">
+  <title>怎么把咖啡日历放到 iPhone 主屏幕？ · 咖律 CafBeat</title>
+  <meta name="description" content="在 iPhone 主屏幕添加咖律 CafBeat 小组件。想看今天喝了几杯，选今日视图。想找这一周或整个月喝过咖啡的日子，选周历或月历。杯子里的每个彩点代表一杯，颜色区分品牌。">
+  <link rel="canonical" href="https://wrzxnx.github.io/cafbeat/zh-Hans/guides/coffee-widget/">
+  <link rel="alternate" hreflang="en" href="https://wrzxnx.github.io/cafbeat/guides/coffee-widget/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://wrzxnx.github.io/cafbeat/zh-Hans/guides/coffee-widget/">
+  <link rel="alternate" hreflang="ko" href="https://wrzxnx.github.io/cafbeat/ko/guides/coffee-widget/">
+  <link rel="alternate" hreflang="x-default" href="https://wrzxnx.github.io/cafbeat/guides/coffee-widget/">
+  <link rel="sitemap" type="application/xml" href="https://wrzxnx.github.io/cafbeat/sitemap.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CafBeat">
+  <meta property="og:title" content="怎么把咖啡日历放到 iPhone 主屏幕？ · 咖律 CafBeat">
+  <meta property="og:description" content="在 iPhone 主屏幕添加咖律 CafBeat 小组件。想看今天喝了几杯，选今日视图。想找这一周或整个月喝过咖啡的日子，选周历或月历。杯子里的每个彩点代表一杯，颜色区分品牌。">
+  <meta property="og:url" content="https://wrzxnx.github.io/cafbeat/zh-Hans/guides/coffee-widget/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://wrzxnx.github.io/cafbeat/assets/zh-Hans/mo0.webp">
+  <meta property="og:image:alt" content="11 月月历小组件，记录了 15 杯">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://wrzxnx.github.io/cafbeat/zh-Hans/guides/coffee-widget/","url":"https://wrzxnx.github.io/cafbeat/zh-Hans/guides/coffee-widget/","name":"怎么把咖啡日历放到 iPhone 主屏幕？ · 咖律 CafBeat","description":"在 iPhone 主屏幕添加咖律 CafBeat 小组件。想看今天喝了几杯，选今日视图。想找这一周或整个月喝过咖啡的日子，选周历或月历。杯子里的每个彩点代表一杯，颜色区分品牌。","inLanguage":"zh-Hans","about":{"@id":"https://wrzxnx.github.io/cafbeat/#app"},"breadcrumb":{"@id":"https://wrzxnx.github.io/cafbeat/zh-Hans/guides/coffee-widget/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://wrzxnx.github.io/cafbeat/zh-Hans/guides/coffee-widget/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"CafBeat","item":"https://wrzxnx.github.io/cafbeat/zh-Hans/"},{"@type":"ListItem","position":2,"name":"查看小组件添加步骤","item":"https://wrzxnx.github.io/cafbeat/zh-Hans/guides/coffee-widget/"}]}]}</script>
+
+  <link rel="icon" href="../../../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../../assets/style.css">
+  <noscript>
+    <style>
+      [data-play],[data-month],#menu,#monthly,.tabs,.ticket,.hint{display:none}
+      noscript audio{display:block;max-width:100%;margin:16px auto}
+    </style>
+  </noscript>
+  <script id="strings" type="application/json">{"root":"../../../","play":"试听咖啡乐章","pause":"暂停播放","days":["周一","周二","周三","周四","周五","周六","周日"],"error":"暂时无法播放，请重试或用 Safari 打开。","monthly":"试听月乐章","close":"关闭"}</script>
+  <script defer src="../../../assets/site.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+    <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.1.8c.1 1.4-.5 2.9-1.4 4-1 1.1-2.2 1.8-3.6 1.7-.2-1.4.5-2.9 1.4-3.9.9-1 2.4-1.7 3.6-1.8ZM20.9 8.6a5.2 5.2 0 0 0-2.5 4.4 5.1 5.1 0 0 0 3.1 4.6c-.5 1.5-1.2 2.8-2.1 4-1 1.4-1.8 2.1-3.2 2.1-1.3 0-1.9-.9-3.9-.9-1.8 0-2.5.9-3.8.9-1.2 0-2.2-.9-3.2-2.3-2.1-2.8-3.6-8-1.6-11.5 1-1.8 2.9-3 4.9-3 1.5 0 2.8 1 3.8 1s2.8-1.2 4.5-1.1c.7 0 2.8.2 4 1.8Z"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4.6a2 2 0 0 1 3-1.8l12.6 7.5a2 2 0 0 1 0 3.4L8 21.2a2 2 0 0 1-3-1.8Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="5" stroke-linecap="round" d="M7.5 5v14m9-14v14"/></symbol>
+    <symbol id="waves" viewBox="0 0 32 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M2 10v4m5-8v12m5-15v18m5-14v10m5-12v14m5-10v6"/></symbol>
+    <symbol id="note" viewBox="0 0 44 48"><path fill="currentColor" d="M13 10Q13 7 16 7L39 2Q42 1 42 4V31C42 39 25 43 25 35Q25 27 37 27V12L18 16V38C18 46 1 49 1 41Q1 34 13 34Z"/></symbol>
+    <symbol id="spark" viewBox="0 0 30 38"><path fill="currentColor" d="M15 0C16 13 19 17 30 19C19 21 16 23 15 38C14 24 11 21 0 19C11 17 14 12 15 0Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="../../../zh-Hans/#top"><img src="../../../assets/icon.png" width="44" height="44" alt="">CafBeat</a>
+    <nav>
+      <a href="../../../zh-Hans/#listen" data-i="listen">咖啡乐章</a>
+      <a href="../../../zh-Hans/#features" data-i="features">功能一览</a>
+      <a href="../../../zh-Hans/#support" data-i="support">常见问题</a>
+    </nav>
+    <div class="actions">
+      <details id="language">
+        <summary class="language" aria-label="语言 · 简体中文">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg>
+        <span id="language-name">简体中文</span>
+        <svg viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg>
+        </summary>
+        <div class="choices"><a href="../../../guides/coffee-widget/" hreflang="en" lang="en">English</a>
+        <a href="../../../zh-Hans/guides/coffee-widget/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a>
+        <a href="../../../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-home>繁體中文 · 首頁</a>
+        <a href="../../../ja/" hreflang="ja" lang="ja" data-home>日本語 · ホーム</a>
+        <a href="../../../ko/guides/coffee-widget/" hreflang="ko" lang="ko">한국어</a>
+        <a href="../../../th/" hreflang="th" lang="th" data-home>ภาษาไทย · หน้าหลัก</a></div>
+      </details>
+      <a class="download" href="https://apps.apple.com/app/id6826456574"><svg aria-hidden="true"><use href="#apple"/></svg><span data-i="download">免费下载</span></a>
+      <button id="menu" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="菜单"><span></span><span></span></button>
+    </div>
+    <nav id="mobile-nav" hidden>
+      <a href="../../../zh-Hans/#listen" data-i="listen">咖啡乐章</a>
+      <a href="../../../zh-Hans/#features" data-i="features">功能一览</a>
+      <a href="../../../zh-Hans/#support" data-i="support">常见问题</a>
+    </nav>
+  </header>
+  <main class="guide" data-topic="coffee-widget">
+    <div class="wrap guide-top">
+      <div class="answer">
+        <div class="crumb"><a href="../../../zh-Hans/">CafBeat</a> <span aria-hidden="true">›</span> <a aria-current="page" href="#top">查看小组件添加步骤</a></div>
+        <h1>怎么把咖啡日历放到 iPhone 主屏幕？</h1>
+        <p>在 iPhone 主屏幕添加咖律 CafBeat 小组件。想看今天喝了几杯，选今日视图。想找这一周或整个月喝过咖啡的日子，选周历或月历。杯子里的每个彩点代表一杯，颜色区分品牌。</p>
+        <div class="shortcuts"><a class="jump" href="#steps">把常看的那段时间放在桌面 <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <figure>
+        <div class="examples"><a href="../../../assets/zh-Hans/day1.webp" data-zoom aria-haspopup="dialog"><img src="../../../assets/zh-Hans/day1.webp" alt="今日小组件，21 日的橙 C 美式"></a><a href="../../../assets/zh-Hans/wk1.webp" data-zoom aria-haspopup="dialog"><img src="../../../assets/zh-Hans/wk1.webp" alt="一周小组件，15 日至 21 日共 10 杯"></a><a href="../../../assets/zh-Hans/mo0.webp" data-zoom aria-haspopup="dialog"><img src="../../../assets/zh-Hans/mo0.webp" alt="11 月月历小组件，记录了 15 杯"></a></div>
+        <figcaption><strong>示例</strong> 看 21 日的橙 C 美式用今日视图。周历把 15 日到 21 日排成一行，月历则能看出 11 月哪些日子有咖啡记录。</figcaption>
+      </figure>
+    </div>
+
+    <div class="wrap guide-body">
+      <section id="steps">
+        <h2>把常看的那段时间放在桌面</h2>
+        <ol><li id="edit"><h3>进入主屏幕编辑状态</h3><p>长按主屏幕空白处，直到图标开始晃动。点左上角的「编辑」，选择「添加小组件」。</p></li>
+          <li><h3>搜索咖律</h3><p>在小组件列表里搜索「咖律」或「CafBeat」，点开查看可用尺寸。</p></li>
+          <li><h3>选择范围</h3><p>滑动预览，选适合的尺寸和视图。看最近一杯用今日，比较最近几天用周历，查整月分布用月历。</p></li>
+          <li><h3>放到合适的位置</h3><p>点「添加小组件」，拖到想放的位置，再点「完成」。需要换主题时，查看咖律里可用的小组件样式。</p></li></ol>
+
+        <a class="under" href="https://support.apple.com/zh-cn/118610">查看 Apple 的小组件添加说明 ↗</a>
+      </section>
+      <aside>
+        <h2>容易出错的地方</h2>
+        <p>杯子上的大号数字是日期。看杯数时，找视图中的总数或杯子里的彩点。同色的点表示同一品牌。</p>
+
+        <h2>免费与 Pro</h2>
+        <p>基础小组件免费。Pro 提供更多杯型、主题和小组件样式，具体选择因地区而异。</p>
+        <a class="under" href="../../../zh-Hans/#faq-free">查看价格与订阅方式</a>
+        <a class="store" href="https://apps.apple.com/app/id6826456574"><svg aria-hidden="true"><use href="#apple"/></svg><span><small data-i="store">下载于</small>App Store</span></a>
+      </aside>
+    </div>
+    <section class="wrap next">
+      <h2>接下来可以试试</h2>
+      <a href="../../../zh-Hans/guides/scan-coffee-label/">怎么用 iPhone 扫描杯贴记录咖啡？ <span aria-hidden="true">→</span></a>
+      <a href="../../../zh-Hans/guides/caffeine-at-bedtime/">怎么查看睡前的咖啡因估算值？ <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <dialog id="viewer">
+    <div class="sheet">
+      <img alt="" src="../../../assets/icon.png">
+      <div id="calendar" hidden aria-hidden="true"></div>
+    </div>
+
+    <button id="close" type="button" aria-label="关闭">×</button>
+  </dialog>
+  <footer class="wrap">
+    <a class="brand" href="../../../zh-Hans/#top"><img src="../../../assets/icon.png" width="35" height="35" alt="">CafBeat</a>
+    <small>© 2026 CafBeat · iPhone · iOS 18+</small>
+    <a data-i="privacy" href="https://wrzxnx.github.io/cafbeat-privacy/?lang=zh-Hans">隐私政策</a>
+    <a data-i="terms" href="https://wrzxnx.github.io/cafbeat-terms/?lang=zh-Hans">用户协议</a>
+    <a data-i="contact" href="mailto:wrzxnx@gmail.com">联系我们</a>
+    <div class="languages" role="navigation" aria-label="语言">
+      <a href="../../../guides/coffee-widget/" hreflang="en" lang="en">English</a>
+        <a href="../../../zh-Hans/guides/coffee-widget/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a>
+        <a href="../../../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-home>繁體中文 · 首頁</a>
+        <a href="../../../ja/" hreflang="ja" lang="ja" data-home>日本語 · ホーム</a>
+        <a href="../../../ko/guides/coffee-widget/" hreflang="ko" lang="ko">한국어</a>
+        <a href="../../../th/" hreflang="th" lang="th" data-home>ภาษาไทย · หน้าหลัก</a>
+    </div>
+  </footer>
+</body>
+</html>
